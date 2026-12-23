@@ -54,7 +54,7 @@
     <string name="settings_help_tools_audit">Recent tool-call audit records (tool name, side effect, decision and duration metadata only). You can clear the history at once.</string>
 
     <string name="settings_help_general">Choose one save folder for browser downloads, novel downloads and all other files, and review the download history.</string>
-    <string name="settings_help_download_path">All downloads are saved to this folder. The default is the "星梦" folder inside the system Downloads directory; use Change download path to pick another folder via the system file manager, or Restore default.</string>
+    <string name="settings_help_download_path">All downloads are saved to this folder. The default is the "ximora" folder inside the system Downloads directory; use Change download path to pick another folder via the system file manager, or Restore default.</string>
     <string name="settings_help_download_history">Files downloaded by the browser and novel downloader (newest first). Tap an entry to open it with a system app; Clear history removes records only and keeps the files.</string>
 
     <string name="settings_help_about">View developer information and the current app version, and check for updates.</string>

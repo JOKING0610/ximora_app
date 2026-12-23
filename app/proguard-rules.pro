@@ -1,8 +1,8 @@
--keep class com.joking.jstudio_app.bridge.NodeWebBridge { *; }
--keepclassmembers class com.joking.jstudio_app.bridge.NodeWebBridge {
+-keep class com.joking.ximora.bridge.NodeWebBridge { *; }
+-keepclassmembers class com.joking.ximora.bridge.NodeWebBridge {
     public static void onNodeMessage(java.lang.String, java.lang.String);
 }
--keepclasseswithmembernames class com.joking.jstudio_app.bridge.NodeWebBridge {
+-keepclasseswithmembernames class com.joking.ximora.bridge.NodeWebBridge {
     native <methods>;
 }
 

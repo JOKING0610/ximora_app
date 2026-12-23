@@ -8,7 +8,7 @@
     <string name="customize_bubble_follow_theme">跟随主题</string>
     <string name="customize_bubble_clear">恢复跟随主题</string>
     <string name="customize_bubble_user_sub">你在对话中发送的消息气泡</string>
-    <string name="customize_bubble_assistant_sub">星梦回复的消息气泡</string>
+    <string name="customize_bubble_assistant_sub">星梦(Ximora)回复的消息气泡</string>
     <string name="customize_bubble_error_sub">出错消息的气泡</string>
 
     <string name="bubble_style_title">对话气泡样式</string>

@@ -285,7 +285,7 @@
     <string name="chat_nav_close">Collapse conversation navigation</string>
     <string name="chat_nav_jump">Jump to turn %1$d</string>
 
-    <string name="floating_ball_content_desc">JStudio floating ball. Tap to open chat, long-press for menu</string>
+    <string name="floating_ball_content_desc">Ximora floating ball. Tap to open chat, long-press for menu</string>
     <string name="chat_menu_screen_perm_hint">Not all permissions are granted. Enable the required permissions on the Permissions page first.</string>
     <string name="chat_menu_screen_perm_open">Open permission settings</string>
     <string name="floating_ball_menu_open_panel">Open chat</string>

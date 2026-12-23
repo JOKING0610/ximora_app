@@ -1,4 +1,4 @@
 <resources>
-    <string name="accessibility_service_name">星梦 · 节点服务（窗口截图）</string>
-    <string name="agent_accessibility_description">供 Android 14+ 的窗口截图与节点动作使用。日常读屏、点击、输入由「星梦」主无障碍服务负责，只有需要按窗口截图时才需要开启本服务。</string>
+    <string name="accessibility_service_name">星梦(Ximora) · 节点服务（窗口截图）</string>
+    <string name="agent_accessibility_description">供 Android 14+ 的窗口截图与节点动作使用。日常读屏、点击、输入由「星梦(Ximora)」主无障碍服务负责，只有需要按窗口截图时才需要开启本服务。</string>
 </resources>

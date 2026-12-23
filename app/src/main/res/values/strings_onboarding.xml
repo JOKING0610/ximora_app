@@ -12,13 +12,13 @@
     <string name="onboarding_state_installed">已安装</string>
     <string name="onboarding_open_failed">未能打开系统设置，请手动前往</string>
 
-    <string name="onboarding_welcome_title">欢迎使用星梦Ximora智能助手</string>
+    <string name="onboarding_welcome_title">欢迎使用星梦(Ximora)智能助手</string>
 
     <string name="onboarding_required_title">开启以下权限以获得最佳体验</string>
     <string name="onboarding_perm_notification">通知权限</string>
     <string name="onboarding_perm_notification_desc">回复通知、任务提醒与下载进度</string>
     <string name="onboarding_perm_notification_listener">通知使用权</string>
-    <string name="onboarding_perm_notification_listener_desc">让星梦能读取系统通知内容</string>
+    <string name="onboarding_perm_notification_listener_desc">让星梦(Ximora)能读取系统通知内容</string>
     <string name="onboarding_perm_storage">所有文件访问</string>
     <string name="onboarding_perm_storage_desc">会话工作区、日志与构建产物读写</string>
     <string name="onboarding_perm_battery">电池优化白名单</string>
@@ -29,7 +29,7 @@
     <string name="onboarding_advanced_title">高级功能</string>
     <string name="onboarding_section_screen">屏幕操控</string>
     <string name="onboarding_perm_accessibility">无障碍服务</string>
-    <string name="onboarding_perm_accessibility_desc">读屏与语义操作，让星梦能替你操作手机</string>
+    <string name="onboarding_perm_accessibility_desc">读屏与语义操作，让星梦(Ximora)能替你操作手机</string>
     <string name="onboarding_perm_overlay">悬浮窗</string>
     <string name="onboarding_perm_overlay_desc">悬浮导航与操作确认层</string>
     <string name="onboarding_section_appdev">APP开发</string>

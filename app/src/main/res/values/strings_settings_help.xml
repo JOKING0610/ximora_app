@@ -3,7 +3,7 @@
     <string name="settings_help_got_it">知道了</string>
     <string name="settings_help_open">查看说明</string>
 
-    <string name="settings_home_greeting_sub">星梦 %1$s · 所有设置都在本机生效</string>
+    <string name="settings_home_greeting_sub">星梦(Ximora) %1$s · 所有设置都在本机生效</string>
     <string name="settings_help_home">这里是设置的起点：顶部搜索框可以按名称或关键词查找设置项；下方按「显示与个性化 / 对话 / 记忆 / 系统与工具 / 拓展 / 关于」分组，每行右侧的小字是当前生效的配置摘要，点按进入对应页面。</string>
     <string name="settings_help_home_search">输入设置项名称或关键词即可即时过滤；支持中英文关键词（如「主题」「theme」），清空后恢复分组入口。点按搜索结果会直接跳到对应设置页。</string>
     <string name="settings_search_count">找到 %1$d 项设置</string>
@@ -19,12 +19,12 @@
     <string name="settings_help_theme_color">主题色用于按钮、开关、选中态与强调文字。可以直接从调色板挑选，也可以开启「动态取色」让主题色跟随应用背景或系统壁纸。</string>
     <string name="settings_help_dynamic_color">开启后会自动从应用背景（图片 / GIF / 视频）中提取主色作为主题色；未设置背景时使用系统壁纸配色（Android 12 及以上）。开启动态取色后手动选色入口会被预览替代。</string>
     <string name="settings_help_font_color">控制正文与标题文字的颜色：「跟随主题」使用默认文字色，也可手动指定颜色；开启动态字体色后会根据壁纸或背景自动派生高对比度文字色。</string>
-    <string name="settings_help_bubble_color">分别设置你发送的消息、星梦回复的消息与错误提示气泡的底色；未设置时跟随当前主题的默认气泡色。</string>
+    <string name="settings_help_bubble_color">分别设置你发送的消息、星梦(Ximora)回复的消息与错误提示气泡的底色；未设置时跟随当前主题的默认气泡色。</string>
     <string name="settings_help_bubble_style">控制聊天消息气泡与思考过程、工具调用、提问、子模型卡片的外壳：「标准实心」绘制底色（新拟态为软面与内凹光影）；「轻描边」只保留发丝描边、底色透明透出背景；「关闭」全部回归纯文字。不影响输入框与胶囊按钮。</string>
     <string name="settings_help_shape">「圆角大小」决定卡片、输入框、胶囊等大多数控件的圆角半径；「描边粗细」决定描边宽度（0 为无描边）。消息气泡的样式由「对话气泡样式」单独控制。</string>
 
-    <string name="settings_help_personalization">定制应用外观：星梦头像、空白会话欢迎语、应用背景（图片 / 视频 / GIF）以及拖动悬浮球。</string>
-    <string name="settings_help_avatar">选择一张图片作为星梦的头像，会显示在聊天消息旁；图片会复制到应用私有目录保存，清除后恢复默认头像。</string>
+    <string name="settings_help_personalization">定制应用外观：星梦(Ximora)头像、空白会话欢迎语、应用背景（图片 / 视频 / GIF）以及拖动悬浮球。</string>
+    <string name="settings_help_avatar">选择一张图片作为星梦(Ximora)的头像，会显示在聊天消息旁；图片会复制到应用私有目录保存，清除后恢复默认头像。</string>
     <string name="settings_help_background">设置应用背景，支持静态图片、GIF 与视频。静态背景可调节透明度、模糊与压暗遮罩；动态背景额外支持音量并可调整为适合屏幕的裁切位置。</string>
     <string name="settings_help_floating_ball">开启后显示一颗可拖动的悬浮球：应用在前台时显示表情与动作，退到后台后点按悬浮球可查看当前对话或切换会话。首次开启需要授予系统「显示在其他应用上层」权限。</string>
     <string name="settings_help_welcome">关闭后，空白会话中的图标、欢迎语与打字机效果会全部隐藏。</string>
@@ -37,8 +37,8 @@
 
     <string name="settings_help_custom_api">接入 OpenAI 兼容、Anthropic 或 Google Gemini 接口的模型服务。可以从常用服务预设开始，填写地址与 API Key，先测试连接再保存；保存后会拉取模型列表供你勾选导入，并可把某个模型设为当前对话模型。密钥仅保存在本机并使用系统密钥库加密。</string>
 
-    <string name="settings_help_phone">管理星梦操控手机的能力与系统授权：上方选择屏幕操控模式并检查所需权限，下方「权限中心」汇总全部权限的当前状态。</string>
-    <string name="settings_help_screen_control">选择星梦操控手机的范围：「关闭」不提供屏幕相关工具；「演示（只读）」可读屏、截图与读通知；「允许控制」额外允许点击、输入、滑动、系统键与启动应用。涉及支付、删除、发送等敏感操作时每次都会先请你确认；模式切换前需先授予无障碍、通知使用权与悬浮窗权限。</string>
+    <string name="settings_help_phone">管理星梦(Ximora)操控手机的能力与系统授权：上方选择屏幕操控模式并检查所需权限，下方「权限中心」汇总全部权限的当前状态。</string>
+    <string name="settings_help_screen_control">选择星梦(Ximora)操控手机的范围：「关闭」不提供屏幕相关工具；「演示（只读）」可读屏、截图与读通知；「允许控制」额外允许点击、输入、滑动、系统键与启动应用。涉及支付、删除、发送等敏感操作时每次都会先请你确认；模式切换前需先授予无障碍、通知使用权与悬浮窗权限。</string>
     <string name="settings_help_permissions">集中展示全部权限的当前状态与系统设置入口；状态会在返回本页时自动刷新。主色表示已授权，红色表示尚未授权。</string>
 
     <string name="settings_help_memory">长期记忆开关与容量设置，以及记忆内容与屏幕操作经验的维护入口。</string>
@@ -54,7 +54,7 @@
     <string name="settings_help_tools_audit">最近的工具调用审计记录（只含工具名、副作用类型、决策与耗时等元信息）；可一键清空历史记录。</string>
 
     <string name="settings_help_general">设置浏览器下载、小说下载等所有文件的统一保存目录，并查看全部下载记录。</string>
-    <string name="settings_help_download_path">所有下载统一保存到此文件夹；默认保存在系统下载目录下的「星梦」文件夹，可点「修改下载路径」通过系统文件管理器选择，或「恢复默认」。</string>
+    <string name="settings_help_download_path">所有下载统一保存到此文件夹；默认保存在系统下载目录下的「ximora」文件夹，可点「修改下载路径」通过系统文件管理器选择，或「恢复默认」。</string>
     <string name="settings_help_download_history">浏览器与小说下载的文件清单（最新在前）。点击记录会用系统应用打开文件；「清空记录」只删除记录，不会删除已下载的文件。</string>
 
     <string name="settings_help_about">查看开发者信息与当前应用版本，并检查软件更新。</string>

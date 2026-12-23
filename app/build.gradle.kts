@@ -26,7 +26,7 @@ val syncModelDefaults = tasks.register<Copy>("syncModelDefaults") {
 }
 
 android {
-    namespace = "com.joking.jstudio_app"
+    namespace = "com.joking.ximora"
     val modelDefaultsDir = layout.buildDirectory.dir("generated/modelDefaults").get().asFile
     sourceSets.getByName("main").resources.srcDir(modelDefaultsDir)
     sourceSets.getByName("test").resources.srcDir(modelDefaultsDir)
@@ -68,7 +68,7 @@ android {
             isShrinkResources = true
             signingConfig = signingConfigs.findByName("release")
             if (signingConfig == null) {
-                logger.warn("[JStudio] 未找到可用的 keystore.properties，Release 包将不带签名、无法直接安装")
+                logger.warn("[Ximora] 未找到可用的 keystore.properties，Release 包将不带签名、无法直接安装")
             }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),

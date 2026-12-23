@@ -22,7 +22,7 @@
     <string name="builder_toolchain_phase_verify">正在校验安装包…</string>
     <string name="builder_toolchain_phase_extract">正在解压安装包…</string>
     <string name="builder_toolchain_phase_preflight">正在自检构建工具…（首次约需数十秒）</string>
-    <string name="builder_toolchain_ready_hint">拓展包已就绪，回到会话即可让星梦帮你创建应用</string>
+    <string name="builder_toolchain_ready_hint">拓展包已就绪，回到会话即可让星梦(Ximora)帮你创建应用</string>
     <string name="builder_toolchain_not_ready_hint">拓展包未就绪，请先安装拓展包</string>
 
     <string name="builder_toolchain_check_update">检查更新</string>

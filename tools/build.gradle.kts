@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.joking.jstudio_app.tools"
+    namespace = "com.joking.ximora.tools"
     compileSdk = 36
 
     defaultConfig {

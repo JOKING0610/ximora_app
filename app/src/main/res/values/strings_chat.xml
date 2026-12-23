@@ -178,7 +178,7 @@
     <string name="chat_screenshot_ready">屏幕截图已就绪 · 将随下一条消息发送（%1$s）</string>
     <string name="chat_remove_screenshot">不带这张截图</string>
     <string name="chat_remove_attachment">移除附件</string>
-    <string name="chat_input_hint">发消息给星梦…</string>
+    <string name="chat_input_hint">发消息给星梦(Ximora)…</string>
     <string name="chat_input_clear">清空输入</string>
     <string name="chat_input_hint_short">请输入…</string>
     <string name="chat_upload_image">上传图片（无大小限制，自动压缩）</string>
@@ -240,8 +240,8 @@
     <string name="chat_tool_dir_summary">共 %1$d 项</string>
     <string name="chat_tool_search_summary">%1$d 个文件 · %2$d 处命中</string>
 
-    <string name="chat_ask_answered">星梦的提问 · 已回答</string>
-    <string name="chat_ask_pending">星梦的提问</string>
+    <string name="chat_ask_answered">星梦(Ximora)的提问 · 已回答</string>
+    <string name="chat_ask_pending">星梦(Ximora)的提问</string>
     <string name="chat_ask_waiting">等待回答…（在下方输入框上方选择）</string>
     <string name="chat_ask_other_prefix">其他：</string>
     <string name="chat_ask_other_input">其他:</string>
@@ -250,7 +250,7 @@
     <string name="chat_ask_confirm">确认</string>
     <string name="chat_ask_prev">上一个</string>
     <string name="chat_ask_next">下一个</string>
-    <string name="chat_ask_needs_confirm">星梦需要你确认</string>
+    <string name="chat_ask_needs_confirm">星梦(Ximora)需要你确认</string>
     <string name="chat_ask_progress">第 %1$d / %2$d 题</string>
     <string name="chat_ask_answered_count">已作答 %1$d / %2$d</string>
     <string name="chat_ask_skip">跳过本题</string>
@@ -265,7 +265,7 @@
 
     <string name="chat_loading_session">正在加载会话…</string>
 
-    <string name="chat_welcome_greeting">你好，我是星梦</string>
+    <string name="chat_welcome_greeting">你好，我是星梦(Ximora)</string>
 
     <string name="chat_image_preview">图片预览</string>
     <string name="chat_viewer_open">打开</string>
@@ -285,7 +285,7 @@
     <string name="chat_nav_close">收起会话导航</string>
     <string name="chat_nav_jump">跳到第 %1$d 轮</string>
 
-    <string name="floating_ball_content_desc">星梦悬浮球，点按打开对话，长按打开菜单</string>
+    <string name="floating_ball_content_desc">星梦(Ximora)悬浮球，点按打开对话，长按打开菜单</string>
     <string name="chat_menu_screen_perm_hint">权限未全部开启：请先在「权限」页开启屏幕操控所需权限。</string>
     <string name="chat_menu_screen_perm_open">前往权限设置</string>
     <string name="floating_ball_menu_open_panel">打开对话</string>

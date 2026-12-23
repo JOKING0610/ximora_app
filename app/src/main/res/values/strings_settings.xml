@@ -50,7 +50,7 @@
 
     <string name="settings_page_phone">权限</string>
     <string name="settings_page_general">下载</string>
-    <string name="settings_home_profile">星梦 · %1$s · %2$s</string>
+    <string name="settings_home_profile">星梦(Ximora) · %1$s · %2$s</string>
     <string name="settings_home_section_system">系统与工具</string>
     <string name="settings_home_section_look">显示与个性化</string>
     <string name="settings_search_hint">搜索设置</string>
@@ -144,7 +144,7 @@
     <string name="settings_redact_enabled_sub">开启后，对话内容里的身份证号/银行卡号在发送给模型前替换为占位文本；本地记录与界面显示不受影响</string>
 
     <string name="settings_memory_enabled">长期记忆</string>
-    <string name="settings_memory_enabled_sub">开启后星梦会在对话中自行判断并记住关于你的长期信息（称呼、偏好、目标等），并在后续对话中自然运用；要不要记由它自己决定，也可以随时让它修改或忘掉</string>
+    <string name="settings_memory_enabled_sub">开启后星梦(Ximora)会在对话中自行判断并记住关于你的长期信息（称呼、偏好、目标等），并在后续对话中自然运用；要不要记由它自己决定，也可以随时让它修改或忘掉</string>
     <string name="settings_memory_max_chars">记忆字数上限</string>
     <string name="settings_memory_entry">管理记忆</string>
     <string name="settings_memory_empty">暂无记忆</string>
@@ -240,7 +240,7 @@
     <string name="settings_font_scale_value">%1$d%%</string>
     <string name="settings_percent_value">%1$d%%</string>
 
-    <string name="settings_avatar">星梦头像</string>
+    <string name="settings_avatar">星梦(Ximora)头像</string>
     <string name="settings_avatar_sub">用于聊天显示</string>
     <string name="settings_avatar_choose">选择图片</string>
     <string name="settings_clear">清除</string>
@@ -334,21 +334,21 @@
 
     <string name="settings_log_view">查看</string>
 
-    <string name="settings_access_mode_desc">让星梦读取并操作手机界面（自动化任务、跨应用工作流）。演示（只读）仅能读屏、等待界面、截图与读通知；允许控制可点击/长按、输入、滚动滑动、返回主页等系统键、启动应用——涉及支付、删除、发送等敏感目标时每次都会先请你确认；所有操作记录在日志可审计。</string>
+    <string name="settings_access_mode_desc">让星梦(Ximora)读取并操作手机界面（自动化任务、跨应用工作流）。演示（只读）仅能读屏、等待界面、截图与读通知；允许控制可点击/长按、输入、滚动滑动、返回主页等系统键、启动应用——涉及支付、删除、发送等敏感目标时每次都会先请你确认；所有操作记录在日志可审计。</string>
     <string name="settings_access_mode_off">关闭</string>
     <string name="settings_access_mode_observe">演示（只读）</string>
     <string name="settings_access_mode_control">允许控制</string>
     <string name="settings_access_mode_off_desc">已关闭：手机环境相关工具不注册给模型，它无法读屏，也无法操作手机；需要时它会提示你来这里开启。</string>
     <string name="settings_access_mode_observe_desc">演示（只读）：可读屏、截图、等待界面、读通知；点击、输入、滑动、系统键、启动应用不可用——模型遇到这类操作会请你切到「允许控制」。</string>
     <string name="settings_access_mode_control_desc">允许控制：全部屏幕工具可用（点击/输入/滑动/系统键/启动应用）；敏感目标每次先弹窗确认，支付转账、密码验证码等高风险操作不受「始终允许」影响。</string>
-    <string name="settings_access_mode_a11y_warning">已选「允许控制」，但无障碍服务未开启：读屏与点击仍然全部不可用。请在下方「权限状态」开启「星梦」的无障碍服务。</string>
-    <string name="settings_always_allow_screen">始终允许星梦操作</string>
+    <string name="settings_access_mode_a11y_warning">已选「允许控制」，但无障碍服务未开启：读屏与点击仍然全部不可用。请在下方「权限状态」开启「星梦(Ximora)」的无障碍服务。</string>
+    <string name="settings_always_allow_screen">始终允许星梦(Ximora)操作</string>
     <string name="settings_always_allow_screen_sub">开启后敏感点击/输入不再逐次弹确认（在确认弹窗点过「始终允许」会自动开启）。支付转账、密码与验证码等高风险操作不受此开关影响，仍会逐次询问。</string>
     <string name="settings_phone_perm_desc">操控手机的三项前置授权；状态实时刷新，未开启的点右侧「前往开启」到系统设置授权。</string>
     <string name="settings_a11y_granted">已授予</string>
     <string name="settings_a11y_not_granted">未授予</string>
     <string name="settings_a11y_hint_on">读屏与点击靠「无障碍服务」。若读屏总是 0 个元素，请到系统设置里把它关掉再重新开启（旧授权会沿用旧配置）。</string>
-    <string name="settings_a11y_hint_off">读屏与点击需要先在系统设置里开启「星梦」的无障碍服务；通知读取需要通知使用权。</string>
+    <string name="settings_a11y_hint_off">读屏与点击需要先在系统设置里开启「星梦(Ximora)」的无障碍服务；通知读取需要通知使用权。</string>
     <string name="settings_delete">删除</string>
 
     <string name="settings_model_params_desc">直接影响模型行为的两项参数。温度越高回答越发散、越低越稳定；最大步数是单轮对话里工具调用的步数上限。拿不准就保持默认。</string>
@@ -361,7 +361,7 @@
 
     <string name="settings_section_app_update">软件更新</string>
     <string name="settings_update_title">软件更新</string>
-    <string name="settings_update_sub">检查并升级到最新版本的星梦</string>
+    <string name="settings_update_sub">检查并升级到最新版本的星梦(Ximora)</string>
     <string name="settings_update_current">当前版本：%1$s</string>
     <string name="settings_update_published">发布时间：%1$s</string>
     <string name="settings_update_check">检查更新</string>

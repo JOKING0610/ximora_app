@@ -1,4 +1,4 @@
 <resources>
-    <string name="accessibility_service_name">Xingmeng · node service (window capture)</string>
-    <string name="agent_accessibility_description">Used for window capture and node-based actions on Android 14+. Normal screen reading and taps are handled by the main Xingmeng accessibility service; enable this one only if you need window screenshots.</string>
+    <string name="accessibility_service_name">Ximora · node service (window capture)</string>
+    <string name="agent_accessibility_description">Used for window capture and node-based actions on Android 14+. Normal screen reading and taps are handled by the main Ximora accessibility service; enable this one only if you need window screenshots.</string>
 </resources>

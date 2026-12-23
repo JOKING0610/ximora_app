@@ -10,8 +10,8 @@
     <string name="memory_summary_count">共 %1$d 字 / %2$d</string>
     <string name="memory_summary_updated_at">更新于 %1$s</string>
     <string name="memory_summary_never">尚未汇总</string>
-    <string name="memory_summary_empty">暂无汇总。星梦在对话中记下信息后，可以在这里一键整理成档案，你也可以直接编辑。</string>
-    <string name="memory_summary_hint">星梦会在对话中自行判断该记住什么；攒到 %1$d 条以上时，用「立即汇总」可以把零散记忆整理进汇总并清掉已整合的条目。</string>
+    <string name="memory_summary_empty">暂无汇总。星梦(Ximora)在对话中记下信息后，可以在这里一键整理成档案，你也可以直接编辑。</string>
+    <string name="memory_summary_hint">星梦(Ximora)会在对话中自行判断该记住什么；攒到 %1$d 条以上时，用「立即汇总」可以把零散记忆整理进汇总并清掉已整合的条目。</string>
     <string name="memory_summary_edit">编辑</string>
     <string name="memory_summary_consolidating">汇总中…</string>
     <string name="memory_summary_consolidate_now">立即汇总</string>
@@ -24,14 +24,14 @@
     <string name="memory_scattered_section">零散记忆</string>
     <string name="memory_scattered_count">共 %1$d 条</string>
     <string name="memory_clear_all">清空全部</string>
-    <string name="memory_disabled_notice">长期记忆已关闭，星梦暂不会记录新记忆。可在「设置 - 长期记忆」中重新开启。</string>
-    <string name="memory_empty">暂无零散记忆。开启「长期记忆」后，星梦会在对话中自行判断并记下关于你的长期信息。</string>
+    <string name="memory_disabled_notice">长期记忆已关闭，星梦(Ximora)暂不会记录新记忆。可在「设置 - 长期记忆」中重新开启。</string>
+    <string name="memory_empty">暂无零散记忆。开启「长期记忆」后，星梦(Ximora)会在对话中自行判断并记下关于你的长期信息。</string>
     <string name="memory_delete_title">删除记忆</string>
-    <string name="memory_delete_message">确定要删除「%1$s」吗？\n汇总里如果也写有这条事实，会一并抹掉，否则它仍会出现在星梦的上下文里。删除后不可恢复。</string>
+    <string name="memory_delete_message">确定要删除「%1$s」吗？\n汇总里如果也写有这条事实，会一并抹掉，否则它仍会出现在星梦(Ximora)的上下文里。删除后不可恢复。</string>
     <string name="memory_delete">删除</string>
     <string name="memory_cancel">取消</string>
     <string name="memory_clear_title">清空全部记忆</string>
-    <string name="memory_clear_message">确定要清空全部记忆与汇总吗？清空后不可恢复，星梦将不再记得这些信息。</string>
+    <string name="memory_clear_message">确定要清空全部记忆与汇总吗？清空后不可恢复，星梦(Ximora)将不再记得这些信息。</string>
     <string name="memory_clear_confirm">清空</string>
     <string name="memory_summary_edit_title">编辑记忆汇总</string>
     <string name="memory_summary_edit_label">汇总内容（为空表示清空）</string>
@@ -44,7 +44,7 @@
     <string name="memory_add_title">新增记忆</string>
     <string name="memory_add_duplicate">这条信息已经在记忆里了（或与已有记忆重复）</string>
     <string name="memory_skill_section">操作经验</string>
-    <string name="memory_skill_empty">还没有记录：星梦在操作手机时学会的做法会出现在这里。</string>
+    <string name="memory_skill_empty">还没有记录：星梦(Ximora)在操作手机时学会的做法会出现在这里。</string>
     <string name="memory_skill_add">新增经验</string>
     <string name="memory_skill_add_title">新增操作经验</string>
     <string name="memory_skill_edit_title">编辑操作经验</string>
@@ -54,7 +54,7 @@
     <string name="memory_skill_delete_title">删除操作经验</string>
     <string name="memory_skill_delete_message">确定要删除「%1$s」吗？删除后同类操作不会再参考它。</string>
     <string name="memory_skill_clear_title">清空操作经验</string>
-    <string name="memory_skill_clear_message">确定要清空全部操作经验吗？清空后不可恢复，星梦遇到同类操作时将不再有这些做法可参考。</string>
+    <string name="memory_skill_clear_message">确定要清空全部操作经验吗？清空后不可恢复，星梦(Ximora)遇到同类操作时将不再有这些做法可参考。</string>
     <string name="memory_skill_off_notice">手机操作已关闭：不会积累新经验，已有的经验仍会参考。</string>
     <string name="memory_back">返回</string>
 
@@ -71,7 +71,7 @@
     <string name="font_refresh_list">刷新字体列表</string>
     <string name="font_installed_section">已安装字体</string>
     <string name="font_installed_empty">暂无已安装的字体</string>
-    <string name="font_preview_sample">星梦 Aa Bb 123</string>
+    <string name="font_preview_sample">星梦(Ximora) Aa Bb 123</string>
     <string name="font_online_tip">提示：在线字体需下载安装后才能显示预览效果；部分字体只包含英文字形，中文会回退到系统字体显示。</string>
     <string name="font_done">完成</string>
     <string name="font_selected">已选择</string>

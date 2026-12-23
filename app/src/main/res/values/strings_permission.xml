@@ -19,7 +19,7 @@
     <string name="perm_accessibility_name">无障碍服务</string>
     <string name="perm_accessibility_desc">用于读取并操作手机界面，实现自动化任务与手机操作</string>
     <string name="perm_notification_listener_name">通知使用权</string>
-    <string name="perm_notification_listener_desc">用于读取系统通知，让星梦能获取通知内容</string>
+    <string name="perm_notification_listener_desc">用于读取系统通知，让星梦(Ximora)能获取通知内容</string>
     <string name="perm_overlay_name">悬浮窗</string>
     <string name="perm_overlay_desc">用于在其他应用上层显示悬浮小窗与操作确认弹窗</string>
     <string name="perm_battery_name">电池优化白名单</string>

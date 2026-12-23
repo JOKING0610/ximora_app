@@ -24,7 +24,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "JStudio-App"
+rootProject.name = "Ximora"
 include(":app")
 include(":agent-core")
 include(":device")
