@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="task_title">任务</string>
+    <string name="settings_reply_notify_enabled">回复完成时通知</string>
+    <string name="settings_reply_notify_enabled_sub">模型回复完成或向你提问时发送系统通知</string>
+    <string name="task_back">返回</string>
+    <string name="task_new">新建任务</string>
+    <string name="task_empty">还没有任务。新建一个任务：写一段提示词，设定时间，到点后它会作为一条消息发进会话，由正常对话自动完成。也可以在对话里把消息「存为任务」。</string>
+    <string name="task_create">创建</string>
+    <string name="task_edit">编辑任务</string>
+    <string name="task_save">保存</string>
+    <string name="task_delete_title">删除任务？</string>
+    <string name="task_delete_desc">「%1$s」及其执行记录将一并删除。</string>
+    <string name="task_delete">删除</string>
+    <string name="task_cancel">取消</string>
+
+    <string name="task_title_label">标题（可选，≤20 字）</string>
+    <string name="task_prompt_label">提示词（到点后作为一条消息发进会话）</string>
+    <string name="task_schedule_section">什么时候执行</string>
+
+    <string name="task_schedule_manual">仅手动</string>
+    <string name="task_schedule_once">一次性 %1$s</string>
+    <string name="task_schedule_daily">每天 %1$s</string>
+    <string name="task_schedule_weekly">每周%1$s %2$s</string>
+    <string name="task_schedule_weekday">工作日 %1$s</string>
+    <string name="task_schedule_interval">每 %1$d 天 %2$s</string>
+    <string name="task_schedule_cron">cron：%1$s</string>
+    <string name="task_schedule_manual_desc">不自动触发，只在任务页点「立即执行」。</string>
+    <string name="task_next_fire">下次执行：%1$s</string>
+    <string name="task_never_fire">不会自动触发</string>
+    <string name="task_last_fired">上次执行：%1$s</string>
+    <string name="task_never_fired">尚未执行</string>
+    <string name="task_enabled">自动执行</string>
+    <string name="task_status_off">已停用</string>
+    <string name="task_status_once_done">已完成</string>
+    <string name="task_status_once_expired">已过期（时间已过）</string>
+    <string name="task_run_now">立即执行</string>
+    <string name="task_open_session">查看会话</string>
+
+    <string name="task_detail_prompt">提示词</string>
+    <string name="task_detail_created">创建于 %1$s</string>
+    <string name="task_detail_updated">更新于 %1$s</string>
+    <string name="task_detail_runs">执行记录</string>
+    <string name="task_detail_runs_empty">还没有执行记录。到点或点「立即执行」后会出现在这里。</string>
+    <string name="task_run_manual">手动</string>
+    <string name="task_run_status_delivered">已发送</string>
+    <string name="task_run_status_queued">排队中</string>
+    <string name="task_run_status_failed">发送失败</string>
+    <string name="task_run_status_skipped">已跳过</string>
+
+    <string name="task_trigger_title">任务设置：%1$s</string>
+    <string name="task_trigger_manual">手动</string>
+    <string name="task_trigger_cron">定时</string>
+    <string name="task_trigger_once">一次性</string>
+    <string name="task_preset_daily">每天</string>
+    <string name="task_preset_weekly">每周</string>
+    <string name="task_preset_weekday">工作日</string>
+    <string name="task_preset_interval">间隔</string>
+    <string name="task_once_today">今天</string>
+    <string name="task_once_tomorrow">明天</string>
+    <string name="task_once_pick_date">选择日期</string>
+    <string name="task_once_future_hint">请选择未来时间</string>
+    <string name="task_time_label">时间</string>
+    <string name="task_interval_label">间隔天数（2-30，每 N 天）</string>
+    <string name="task_weekday_labels">周一,周二,周三,周四,周五,周六,周日</string>
+    <string name="task_cron_invalid">cron 表达式无效</string>
+    <string name="task_cron_next">下次执行：%1$s</string>
+    <string name="task_cron_never">未来两个月内没有命中时间</string>
+    <string name="task_custom_hint">保存的自定义 cron 表达式（只读保留）；改用手动或周期预设会覆盖它。</string>
+
+    <string name="task_notice_created">任务已创建</string>
+    <string name="task_notice_saved">任务已保存</string>
+    <string name="task_notice_deleted">任务已删除</string>
+    <string name="task_notice_delivered">已发送到会话</string>
+    <string name="task_notice_queued">任务已排队，将在应用可用时发送</string>
+    <string name="task_notice_missing">任务不存在</string>
+    <string name="task_save_failed">保存失败：%1$s</string>
+
+    <string name="task_notify_due">任务到点：%1$s，点按查看并执行</string>
+
+</resources>

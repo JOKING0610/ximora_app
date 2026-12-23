@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">星梦</string>
+    <string name="accessibility_description">让星梦读取当前界面并执行点击、输入、启动应用等操作，用于自动化任务与手机操作功能；仅在你于设置中开启「手机操作」后生效。</string>
+</resources>

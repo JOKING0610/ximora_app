@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_fetching_announcements">Fetching announcements…</string>
+
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_next_arrow">Next →</string>
+    <string name="onboarding_start">Get started</string>
+    <string name="onboarding_go_enable">Enable</string>
+    <string name="onboarding_install">Install</string>
+    <string name="onboarding_state_off">Off</string>
+    <string name="onboarding_state_on">On</string>
+    <string name="onboarding_state_installed">Installed</string>
+    <string name="onboarding_open_failed">Could not open system settings, please go there manually</string>
+
+    <string name="onboarding_welcome_title">Welcome to Ximora AI Assistant</string>
+
+    <string name="onboarding_required_title">Enable the following permissions for the best experience</string>
+    <string name="onboarding_perm_notification">Notifications</string>
+    <string name="onboarding_perm_notification_desc">Reply notifications, task reminders and download progress</string>
+    <string name="onboarding_perm_notification_listener">Notification access</string>
+    <string name="onboarding_perm_notification_listener_desc">Let the assistant read system notification content</string>
+    <string name="onboarding_perm_storage">All files access</string>
+    <string name="onboarding_perm_storage_desc">Session workspace, logs and build outputs</string>
+    <string name="onboarding_perm_battery">Battery optimization exemption</string>
+    <string name="onboarding_perm_battery_desc">Keep background tasks from being killed</string>
+    <string name="onboarding_perm_install">Install unknown apps</string>
+    <string name="onboarding_perm_install_desc">Install app updates and self-built APKs</string>
+
+    <string name="onboarding_advanced_title">Advanced features</string>
+    <string name="onboarding_section_screen">Screen control</string>
+    <string name="onboarding_perm_accessibility">Accessibility service</string>
+    <string name="onboarding_perm_accessibility_desc">Read the screen and operate the phone on your behalf</string>
+    <string name="onboarding_perm_overlay">Display over other apps</string>
+    <string name="onboarding_perm_overlay_desc">Floating navigation and confirm overlay</string>
+    <string name="onboarding_section_appdev">App development</string>
+    <string name="onboarding_toolchain_row">App builder extension pack</string>
+    <string name="onboarding_toolchain_row_desc">Toolchain for building APKs on device; can be installed later in Settings - More</string>
+    <string name="onboarding_toolchain_phase_download">Downloading</string>
+    <string name="onboarding_toolchain_phase_verify">Verifying</string>
+    <string name="onboarding_toolchain_phase_extract">Extracting</string>
+    <string name="onboarding_toolchain_phase_preflight">Preflight check</string>
+    <string name="onboarding_toolchain_ready">Extension pack is ready</string>
+
+    <string name="onboarding_ready_title">Everything is ready</string>
+</resources>

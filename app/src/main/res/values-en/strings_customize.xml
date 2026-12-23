@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="customize_bubble_colors">Chat bubble colors</string>
+    <string name="customize_bubble_user">Your bubbles</string>
+    <string name="customize_bubble_assistant">Assistant bubbles</string>
+    <string name="customize_bubble_error">Error bubbles</string>
+    <string name="customize_bubble_follow_theme">Follow theme</string>
+    <string name="customize_bubble_clear">Back to theme default</string>
+    <string name="customize_bubble_user_sub">Messages you send in the chat</string>
+    <string name="customize_bubble_assistant_sub">Messages Ximora replies with</string>
+    <string name="customize_bubble_error_sub">Bubbles shown when something fails</string>
+
+    <string name="bubble_style_title">Chat bubble style</string>
+    <string name="bubble_style_filled">Standard</string>
+    <string name="bubble_style_outline">Outline</string>
+    <string name="bubble_style_off">Off</string>
+    <string name="bubble_style_filled_desc">Messages plus thinking, tool and other cards appear as filled bubbles or soft cards; corner radius follows the Shapes settings above.</string>
+    <string name="bubble_style_outline_desc">Messages plus thinking, tool and other cards are transparent with a thin outline only. Your own bubbles get an accent outline so both sides stay distinguishable.</string>
+    <string name="bubble_style_off_desc">No bubbles: messages show as plain text, with no fill and no border. Thinking and tool cards drop their styling too.</string>
+    <string name="bubble_style_off_color_note">Bubble style is off, so the bubble colors below have no effect for now.</string>
+
+    <string name="customize_pick_bubble_color">Choose bubble color</string>
+    <string name="customize_pick_theme_color">Choose theme color</string>
+    <string name="customize_pick_font_color">Choose font color</string>
+    <string name="customize_color_restore_default">Restore default</string>
+    <string name="customize_color_selected">Selected</string>
+
+    <string name="customize_palette_confirm">Use this color</string>
+    <string name="customize_palette_hex_label">Hex</string>
+    <string name="customize_palette_hex_hint">6 hex digits, e.g. 2563EB</string>
+    <string name="customize_palette_hex_invalid">Invalid format: expects 6 hex digits (0-9, A-F)</string>
+    <string name="customize_palette_presets">Presets</string>
+
+    <string name="customize_font_color">Font color</string>
+    <string name="customize_font_color_sub">Affects body and heading text throughout the app</string>
+    <string name="customize_dynamic_font_color">Adjust text color too</string>
+    <string name="customize_dynamic_font_color_sub">When dynamic color is on, text color follows the wallpaper\'s dominant color too. A manually chosen font color takes precedence.</string>
+    <string name="customize_dynamic_font_color_needs_background">Set a background under Personalization → App background first (image, GIF, or video); text color then follows its dominant color.</string>
+    <string name="font_color_source_manual">Manual</string>
+    <string name="font_color_source_dynamic">Wallpaper</string>
+    <string name="font_color_source_theme">Theme default</string>
+    <string name="font_color_manual_priority_note">Manual font color is set — it overrides the wallpaper-derived color</string>
+
+    <string name="color_sky_blue">Sky Blue</string>
+    <string name="color_lake_green">Lake Green</string>
+    <string name="color_mint_green">Mint Green</string>
+    <string name="color_matcha_green">Matcha Green</string>
+    <string name="color_orange">Tangerine</string>
+    <string name="color_coral">Coral</string>
+    <string name="color_amber_yellow">Amber</string>
+    <string name="color_lemon_yellow">Lemon</string>
+    <string name="color_cherry_red">Cherry Red</string>
+    <string name="color_rose_pink">Rose Pink</string>
+    <string name="color_rose_light">Rose</string>
+    <string name="color_sakura_pink">Sakura Pink</string>
+    <string name="color_grape_purple">Grape Purple</string>
+    <string name="color_indigo">Indigo</string>
+    <string name="color_brand_blue">Royal Blue</string>
+    <string name="color_graphite_gray">Graphite</string>
+
+    <string name="color_graphite_black">Graphite Black</string>
+    <string name="color_carbon_black">Carbon Black</string>
+    <string name="color_ink_black">Ink Black</string>
+    <string name="color_slate_gray">Slate Gray</string>
+    <string name="color_silver_gray">Silver Gray</string>
+    <string name="color_navy_blue">Navy Blue</string>
+    <string name="color_dark_green">Forest Green</string>
+    <string name="color_wine_red">Wine Red</string>
+    <string name="color_deep_purple">Deep Purple</string>
+    <string name="color_coffee_brown">Coffee Brown</string>
+
+    <string name="color_cyan">Cyan</string>
+    <string name="color_lavender">Lavender</string>
+    <string name="color_light_green">Light Green</string>
+    <string name="color_light_yellow">Light Yellow</string>
+    <string name="color_ivory_white">Ivory White</string>
+    <string name="color_pure_white">Pure White</string>
+
+    <string name="dynamic_color_preview">Current dynamic theme color</string>
+    <string name="dynamic_color_preview_sub">Derives the primary and supporting colors actually present in your app background (image, GIF, or video), then assigns them by role — buttons, containers, hairlines and surfaces. Left to right: primary, secondary, accent.</string>
+    <string name="dynamic_color_preview_sub_system">No app background is set, so the colors come from the system wallpaper palette and are still assigned by role — buttons, containers, hairlines and surfaces.</string>
+    <string name="dynamic_color_active">Active</string>
+    <string name="dynamic_color_neutral_note">This wallpaper is almost achromatic (black, white or gray), so the style keeps its own theme color; only surfaces and hairlines take on its warmth or coolness.</string>
+    <string name="bubble_follows_dynamic">Follows dynamic theme color</string>
+
+    <string name="settings_section_ui_colors">Element colors</string>
+    <string name="ui_colors_sub">Set colors for individual UI regions. Unset slots follow the theme; with dynamic color on they take role-matched wallpaper colors.</string>
+    <string name="ui_colors_dynamic_note">Dynamic color is on: unset slots automatically use role-matched colors from the dynamic palette. Manual picks take priority.</string>
+    <string name="ui_colors_group_surface">Surfaces</string>
+    <string name="ui_colors_group_text_border">Text and borders</string>
+    <string name="ui_color_page_bg">Page background</string>
+    <string name="ui_color_page_bg_sub">The base layer behind the whole page</string>
+    <string name="ui_color_surface">Cards and panels</string>
+    <string name="ui_color_surface_sub">Fill for cards, popovers, menus and assistant bubbles</string>
+    <string name="ui_color_input_bar">Input area</string>
+    <string name="ui_color_input_bar_sub">Fill for the chat composer and input area</string>
+    <string name="ui_color_top_bar">Top bar</string>
+    <string name="ui_color_top_bar_sub">Fill for the chat top bar and browser toolbar</string>
+    <string name="ui_color_sub_text">Secondary text</string>
+    <string name="ui_color_sub_text_sub">Captions, timestamps and secondary labels</string>
+    <string name="ui_color_border">Borders and dividers</string>
+    <string name="ui_color_border_sub">Card outlines, input edges and dividers (hairlines use a lighter step)</string>
+    <string name="customize_pick_ui_color">Choose %1$s color</string>
+
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_section_python_runtime">Python 运行拓展包</string>
+    <string name="settings_python_runtime_title">Python 运行拓展包</string>
+    <string name="settings_python_runtime_sub">skill 里的 .py 脚本依赖此运行包（zip 导入或在线安装，不打包进安装包），导入后 python_run 才可运行</string>
+    <string name="settings_python_runtime_import">导入 zip</string>
+    <string name="settings_python_runtime_install">在线安装</string>
+    <string name="settings_python_runtime_delete">删除运行包</string>
+    <string name="settings_python_runtime_delete_confirm">确定删除 Python 运行包？删除后 skill 的 .py 脚本将无法运行，需重新导入。</string>
+    <string name="settings_python_runtime_deleted">运行包已删除</string>
+    <string name="settings_python_runtime_progress">下载中 %1$d%%</string>
+    <string name="settings_python_runtime_import_failed">导入失败：%1$s</string>
+    <string name="settings_python_runtime_install_failed">安装失败：%1$s</string>
+    <string name="settings_python_runtime_check_update">检查更新</string>
+    <string name="settings_python_runtime_update_checking">正在检查更新…</string>
+    <string name="settings_python_runtime_update_found">发现新版本 %1$s</string>
+    <string name="settings_python_runtime_update_latest">已是最新版本 %1$s</string>
+    <string name="settings_python_runtime_update_failed">检查更新失败，请稍后重试</string>
+    <string name="settings_python_runtime_install_remote">从服务器安装 %1$s</string>
+    <string name="settings_python_runtime_install_update">安装新版本</string>
+    <string name="settings_python_runtime_redownload">重新下载安装</string>
+    <string name="settings_python_runtime_ready_hint">运行包已就绪，python_run 可运行 skill 的 .py 脚本</string>
+    <string name="settings_python_runtime_not_ready_hint">导入或在线安装运行包后即可运行 Python</string>
+
+    <string name="settings_node_runtime_install_update">安装新版本</string>
+    <string name="settings_node_runtime_redownload">重新下载安装</string>
+    <string name="settings_node_runtime_ready_hint">运行包已就绪，网页服务可用</string>
+    <string name="settings_node_runtime_not_ready_hint">导入或在线安装运行包后网页服务才可用</string>
+
+    <string name="python_run_confirm_title">运行 Python</string>
+    <string name="python_run_confirm_message">即将运行：%1$s\n\nPython 代码可访问运行环境允许的文件与网络。确认运行？</string>
+
+</resources>

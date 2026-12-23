@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ximora</string>
+    <string name="accessibility_description">Allows Ximora to read the current interface and perform actions such as clicking, inputting, and launching apps, used for automation tasks and phone operations; only takes effect after you enable "Phone Operations" in settings.</string>
+</resources>

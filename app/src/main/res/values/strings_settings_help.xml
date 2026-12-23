@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_help_got_it">知道了</string>
+    <string name="settings_help_open">查看说明</string>
+
+    <string name="settings_home_greeting_sub">星梦 %1$s · 所有设置都在本机生效</string>
+    <string name="settings_help_home">这里是设置的起点：顶部搜索框可以按名称或关键词查找设置项；下方按「显示与个性化 / 对话 / 记忆 / 系统与工具 / 拓展 / 关于」分组，每行右侧的小字是当前生效的配置摘要，点按进入对应页面。</string>
+    <string name="settings_help_home_search">输入设置项名称或关键词即可即时过滤；支持中英文关键词（如「主题」「theme」），清空后恢复分组入口。点按搜索结果会直接跳到对应设置页。</string>
+    <string name="settings_search_count">找到 %1$d 项设置</string>
+
+    <string name="settings_help_appearance">这一页决定应用的整体观感：界面风格（极简扁平 / 云间微光）、主题（浅色 / 深色 / 跟随系统）、界面动效、字体与语言。所有改动立即生效并自动保存。</string>
+    <string name="settings_help_style">界面风格决定所有控件的材质与圆角气质：「极简扁平」用干净的纯色与发丝描边；「云间微光」是柔和的新拟态软面，控件带柔和凸起与内嵌阴影。风格与主题相互独立。</string>
+    <string name="settings_help_theme">选择应用的明暗模式，同时作用于聊天页、设置页与各弹窗；「跟随系统」会随系统深浅色切换实时变化。</string>
+    <string name="settings_help_anim">过渡动画的快慢总闸。「完整」保持所有动效；「减弱」将动画时长减半；「关闭」让页面切换与淡入立即落位，按压反馈也改为瞬时到位。只影响动画过程，不影响布局与配色。</string>
+    <string name="settings_help_font">「应用字体」从系统字体中选择一款用于对话正文；「字体大小」与「消息行距」分别调整文字缩放比例与行间距，松手后自动保存。</string>
+    <string name="settings_help_language">切换界面语言后整个应用立即重建并生效；「跟随系统」会自动使用系统语言（简体中文 / English）。</string>
+
+    <string name="settings_help_colors">统一管理主题色、文字颜色、三类消息气泡颜色，以及对话气泡样式、圆角与描边等形状参数。</string>
+    <string name="settings_help_theme_color">主题色用于按钮、开关、选中态与强调文字。可以直接从调色板挑选，也可以开启「动态取色」让主题色跟随应用背景或系统壁纸。</string>
+    <string name="settings_help_dynamic_color">开启后会自动从应用背景（图片 / GIF / 视频）中提取主色作为主题色；未设置背景时使用系统壁纸配色（Android 12 及以上）。开启动态取色后手动选色入口会被预览替代。</string>
+    <string name="settings_help_font_color">控制正文与标题文字的颜色：「跟随主题」使用默认文字色，也可手动指定颜色；开启动态字体色后会根据壁纸或背景自动派生高对比度文字色。</string>
+    <string name="settings_help_bubble_color">分别设置你发送的消息、星梦回复的消息与错误提示气泡的底色；未设置时跟随当前主题的默认气泡色。</string>
+    <string name="settings_help_bubble_style">控制聊天消息气泡与思考过程、工具调用、提问、子模型卡片的外壳：「标准实心」绘制底色（新拟态为软面与内凹光影）；「轻描边」只保留发丝描边、底色透明透出背景；「关闭」全部回归纯文字。不影响输入框与胶囊按钮。</string>
+    <string name="settings_help_shape">「圆角大小」决定卡片、输入框、胶囊等大多数控件的圆角半径；「描边粗细」决定描边宽度（0 为无描边）。消息气泡的样式由「对话气泡样式」单独控制。</string>
+
+    <string name="settings_help_personalization">定制应用外观：星梦头像、空白会话欢迎语、应用背景（图片 / 视频 / GIF）以及拖动悬浮球。</string>
+    <string name="settings_help_avatar">选择一张图片作为星梦的头像，会显示在聊天消息旁；图片会复制到应用私有目录保存，清除后恢复默认头像。</string>
+    <string name="settings_help_background">设置应用背景，支持静态图片、GIF 与视频。静态背景可调节透明度、模糊与压暗遮罩；动态背景额外支持音量并可调整为适合屏幕的裁切位置。</string>
+    <string name="settings_help_floating_ball">开启后显示一颗可拖动的悬浮球：应用在前台时显示表情与动作，退到后台后点按悬浮球可查看当前对话或切换会话。首次开启需要授予系统「显示在其他应用上层」权限。</string>
+    <string name="settings_help_welcome">关闭后，空白会话中的图标、欢迎语与打字机效果会全部隐藏。</string>
+
+    <string name="settings_help_chat">调整对话行为：模型系统提示词、各项对话能力开关、上下文压缩阈值，以及启动与导航行为。</string>
+    <string name="settings_help_prompt">内置提示词始终生效，这里填写的额外设定会追加在其后，可用来指定角色、语气或回答偏好。留空则只使用内置提示词。</string>
+    <string name="settings_help_capabilities">这些开关决定模型在对话里可以使用哪些能力、界面展示哪些过程。关闭后对应工具不会注册给模型，开关状态只影响以后新发起的对话。</string>
+    <string name="settings_help_compression">当对话占用达到上下文总量的该比例时，会自动把较早的对话压缩成结构化摘要再继续；原始消息仍保留在会话中，模型需要细节时可通过「历史检索」工具查回原文。</string>
+    <string name="settings_help_startup_nav">「启动时打开上次会话」决定应用重新打开时进入最近一次对话还是新建对话；「对话跳转按钮」显示轮次导航刻度条并可选择位置；「会话顶部/底部透明」让消息从顶栏与输入区下方滚过。</string>
+
+    <string name="settings_help_custom_api">接入 OpenAI 兼容、Anthropic 或 Google Gemini 接口的模型服务。可以从常用服务预设开始，填写地址与 API Key，先测试连接再保存；保存后会拉取模型列表供你勾选导入，并可把某个模型设为当前对话模型。密钥仅保存在本机并使用系统密钥库加密。</string>
+
+    <string name="settings_help_phone">管理星梦操控手机的能力与系统授权：上方选择屏幕操控模式并检查所需权限，下方「权限中心」汇总全部权限的当前状态。</string>
+    <string name="settings_help_screen_control">选择星梦操控手机的范围：「关闭」不提供屏幕相关工具；「演示（只读）」可读屏、截图与读通知；「允许控制」额外允许点击、输入、滑动、系统键与启动应用。涉及支付、删除、发送等敏感操作时每次都会先请你确认；模式切换前需先授予无障碍、通知使用权与悬浮窗权限。</string>
+    <string name="settings_help_permissions">集中展示全部权限的当前状态与系统设置入口；状态会在返回本页时自动刷新。主色表示已授权，红色表示尚未授权。</string>
+
+    <string name="settings_help_memory">长期记忆开关与容量设置，以及记忆内容与屏幕操作经验的维护入口。</string>
+
+    <string name="settings_help_extensions">管理应用扩展能力：本地开发包、Node.js 与 Python 运行包，以及离线语音模型。</string>
+    <string name="settings_help_node_runtime">Node.js 运行拓展包：内嵌网页服务依赖此运行包，不再打包进安装包，首次使用前需下载或导入，支持检查更新与删除。</string>
+    <string name="settings_help_python_runtime">Python 运行包：供技能中的 .py 脚本与 python 工具使用，首次使用前需下载；支持检查更新与删除。</string>
+    <string name="settings_help_speech_model">离线语音模型：用于语音输入，模型文件不随安装包分发，可按需下载或导入。就绪后点「语音测试」可立即试用。</string>
+
+    <string name="settings_help_tools">按能力包管理模型可用的工具，并查看运行状态与安全审计记录。</string>
+    <string name="settings_help_tools_packages">能力包决定模型能使用哪一类工具。高风险能力包默认关闭，开启前会先说明权限与数据范围；开启后每次敏感调用仍需逐次确认。</string>
+    <string name="settings_help_tools_status">显示当前启用的工具数量，以及因缺少 Root、无障碍或通知使用权而暂未提供给模型的工具与原因。</string>
+    <string name="settings_help_tools_audit">最近的工具调用审计记录（只含工具名、副作用类型、决策与耗时等元信息）；可一键清空历史记录。</string>
+
+    <string name="settings_help_general">设置浏览器下载、小说下载等所有文件的统一保存目录，并查看全部下载记录。</string>
+    <string name="settings_help_download_path">所有下载统一保存到此文件夹；默认保存在系统下载目录下的「星梦」文件夹，可点「修改下载路径」通过系统文件管理器选择，或「恢复默认」。</string>
+    <string name="settings_help_download_history">浏览器与小说下载的文件清单（最新在前）。点击记录会用系统应用打开文件；「清空记录」只删除记录，不会删除已下载的文件。</string>
+
+    <string name="settings_help_about">查看开发者信息与当前应用版本，并检查软件更新。</string>
+    <string name="settings_help_update">检查服务器上是否有新版本；发现更新后会显示体积与更新说明，下载并校验 SHA-256 后拉起系统安装。</string>
+
+    <string name="settings_help_ui_colors">把界面拆成页面底色、卡片与面板、输入区、顶部栏、次要文字、描边与分割线六个槽位分别上色。留空即跟随主题；动态取色开启时，未指定的槽位会自动采用壁纸展开的对应角色色，手动指定优先。</string>
+</resources>

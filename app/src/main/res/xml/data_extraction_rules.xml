@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="custom_models.json"/>
+        <exclude domain="file" path="models.json"/>
+        <exclude domain="file" path="model_usage.json"/>
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="custom_models.json"/>
+        <exclude domain="file" path="models.json"/>
+        <exclude domain="file" path="model_usage.json"/>
+    </device-transfer>
+</data-extraction-rules>

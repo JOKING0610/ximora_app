@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+# 各 Gradle 模块的构建产物（仅匹配根目录与模块根目录的 build，避免误伤源码包名 build）
+/build/
+/*/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Kotlin 2.x session dir / signing config / build logs
+.kotlin/
+keystore.properties
+*.jks
+*.keystore
+/.comment-removal-backups/
+*.log
+/dist/
+__pycache__/
+/.vscode/
+/.trae/tmp/

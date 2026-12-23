@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_help_got_it">Got it</string>
+    <string name="settings_help_open">View help</string>
+
+    <string name="settings_home_greeting_sub">Ximora %1$s · All settings apply on this device</string>
+    <string name="settings_help_home">This is the starting point for settings: use the search box at the top to find items by name or keyword; below, entries are grouped into Display &amp; Personalization, Chat, Memory, System &amp; Tools, Extensions and About. The small text on the right of each row summarizes the current value — tap to open that page.</string>
+    <string name="settings_help_home_search">Type a setting name or keyword to filter instantly. Both Chinese and English keywords work (e.g. "theme" or "主题"); clear the field to restore the grouped entries. Tapping a result opens its settings page directly.</string>
+    <string name="settings_search_count">%1$d settings found</string>
+
+    <string name="settings_help_appearance">This page controls the overall look of the app: interface style (Minimal Flat / Cloud Glow), theme (Light / Dark / Follow system), motion, typography and language. Every change takes effect immediately and is saved automatically.</string>
+    <string name="settings_help_style">Interface style sets the material and corner character of every control: Minimal Flat uses clean solid colors with hairline borders; Cloud Glow uses soft neumorphic surfaces with gentle raised highlights and inset shadows. Style and theme are independent.</string>
+    <string name="settings_help_theme">Chooses the light or dark appearance for chat, settings and dialogs. Follow system switches automatically with the system dark mode.</string>
+    <string name="settings_help_anim">Master switch for transition speed. Full keeps all motion; Reduced halves every duration; Off makes page transitions and fades land instantly and press feedback snap. Only animation timing is affected — layout and colors stay the same.</string>
+    <string name="settings_help_font">App font picks a system typeface for conversation text; Font size and Message line height adjust text scale and line spacing. Changes are saved when you release the slider.</string>
+    <string name="settings_help_language">Switching the language rebuilds the app immediately. Follow system uses the device language (Simplified Chinese / English).</string>
+
+    <string name="settings_help_colors">Manage accent color, text color, the three message bubble colors, plus bubble style, corner radius and border width.</string>
+    <string name="settings_help_theme_color">The accent color is used for buttons, switches, selected states and emphasis. Pick one from the palette, or enable Dynamic color to follow the app background or system wallpaper.</string>
+    <string name="settings_help_dynamic_color">When enabled, the accent color is extracted from the app background (image / GIF / video); without a background, the system wallpaper palette is used (Android 12+). With dynamic color active, the manual picker is replaced by a live preview.</string>
+    <string name="settings_help_font_color">Controls the color of body and title text: Follow theme uses the default text color, or pick a color manually. Dynamic font color derives a high-contrast text color from the wallpaper or background.</string>
+    <string name="settings_help_bubble_color">Sets the bubble background for your messages, Ximora\'s replies and error messages separately. When unset, each follows the current theme default.</string>
+    <string name="settings_help_bubble_style">Controls the shell of chat message bubbles plus thinking, tool, ask and sub-agent cards: Filled draws a fill (soft surface and inset light in neumorphic); Outline keeps only a hairline border with transparent fill; Off renders everything as plain text. Does not affect the input bar or pill buttons.</string>
+    <string name="settings_help_shape">Corner radius controls most controls such as cards, inputs and pills; border width sets the outline thickness (0 = none). Message bubble appearance is controlled separately by Bubble style.</string>
+
+    <string name="settings_help_personalization">Customize the look: Ximora\'s avatar, the empty-chat greeting, the app background (image / video / GIF) and the draggable floating ball.</string>
+    <string name="settings_help_avatar">Pick an image as Ximora\'s avatar shown beside chat messages. The image is copied into the app\'s private storage; clear it to restore the default avatar.</string>
+    <string name="settings_help_background">Set an app background from a still image, GIF or video. Still backgrounds support opacity, blur and dim; videos additionally support volume and cropping to fit the screen.</string>
+    <string name="settings_help_floating_ball">Shows a draggable floating ball: in the foreground it shows expressions and motion; in the background, tap it to view the current chat or switch sessions. First use requires the "display over other apps" permission.</string>
+    <string name="settings_help_welcome">When off, the empty-chat icon, greeting and typewriter effect are all hidden.</string>
+
+    <string name="settings_help_chat">Tune conversation behavior: system prompt, capability switches, context compression threshold, and startup/navigation options.</string>
+    <string name="settings_help_prompt">The built-in prompt always applies; extra instructions entered here are appended after it to set a role, tone or answering preference. Leave empty to use only the built-in prompt.</string>
+    <string name="settings_help_capabilities">These switches decide which capabilities the model may use in chat and which process details are shown. Turning one off stops the related tools from being registered; changes apply to conversations started afterwards.</string>
+    <string name="settings_help_compression">When the conversation reaches this percentage of the context window, older turns are compressed into a structured summary. Original messages stay in the session and can be recalled with the history search tool when details are needed.</string>
+    <string name="settings_help_startup_nav">Open last session decides whether the app resumes the most recent chat or starts a new one; Navigation jump button shows the turn scrubber and lets you pick its position; Transparent top/bottom lets messages scroll beneath the header and input bar.</string>
+
+    <string name="settings_help_custom_api">Connect model services compatible with OpenAI, Anthropic or Google Gemini APIs. Start from a common-service preset, enter the URL and API key, and test the connection before saving; after saving, the models of that provider are fetched for you to pick and import, and any model can be set as the current chat model. API keys stay on this device and are encrypted with the system keystore.</string>
+
+    <string name="settings_help_phone">Manage Ximora\'s phone-control capabilities and system permissions: choose the screen-control mode and check required permissions above; the Permission center below lists every permission\'s current state.</string>
+    <string name="settings_help_screen_control">Choose how much of the phone Ximora may control: Off exposes no screen tools; Observe (read-only) can read the screen, take screenshots and read notifications; Allow control additionally permits taps, typing, swiping, system keys and launching apps. Sensitive actions such as payments, deletions or sending always ask for confirmation; switching modes requires accessibility, notification access and overlay permissions first.</string>
+    <string name="settings_help_permissions">Lists every permission with its current state and a shortcut to system settings. States refresh when you return to this page. Accent color means granted, red means not granted.</string>
+
+    <string name="settings_help_memory">Long-term memory switch and capacity, plus entry points to manage memories and screen-operation experience.</string>
+
+    <string name="settings_help_extensions">Manage app extensions: local builder packages, Node.js and Python runtimes, and offline speech models.</string>
+    <string name="settings_help_node_runtime">Node.js runtime package: the embedded web service depends on it. It is no longer bundled in the APK — download or import it before first use; check for updates or delete it anytime.</string>
+    <string name="settings_help_python_runtime">Python runtime: used by .py scripts in skills and the python tool. Download it before first use; check for updates or delete it anytime.</string>
+    <string name="settings_help_speech_model">Offline speech model for voice input. Model files are not bundled; download or import on demand. Once ready, tap Voice test to try it out.</string>
+
+    <string name="settings_help_tools">Enable tools for the model by capability package, and review runtime status and the security audit log.</string>
+    <string name="settings_help_tools_packages">Capability packages decide which kinds of tools the model may use. High-risk packages are off by default and explain their permissions and data scope before enabling; sensitive calls still require confirmation each time.</string>
+    <string name="settings_help_tools_status">Shows how many tools are enabled and which tools are withheld from the model because Root, accessibility or notification access is missing.</string>
+    <string name="settings_help_tools_audit">Recent tool-call audit records (tool name, side effect, decision and duration metadata only). You can clear the history at once.</string>
+
+    <string name="settings_help_general">Choose one save folder for browser downloads, novel downloads and all other files, and review the download history.</string>
+    <string name="settings_help_download_path">All downloads are saved to this folder. The default is the "星梦" folder inside the system Downloads directory; use Change download path to pick another folder via the system file manager, or Restore default.</string>
+    <string name="settings_help_download_history">Files downloaded by the browser and novel downloader (newest first). Tap an entry to open it with a system app; Clear history removes records only and keeps the files.</string>
+
+    <string name="settings_help_about">View developer information and the current app version, and check for updates.</string>
+    <string name="settings_help_update">Checks the server for a newer version. When found, it shows size and release notes, downloads with SHA-256 verification, then launches the system installer.</string>
+
+    <string name="settings_help_ui_colors">Colors the UI slot by slot: page background, cards and panels, input area, top bar, secondary text, and borders and dividers. Leave a slot unset to follow the theme; with dynamic color on, each unset slot takes the matching role derived from your wallpaper, while manual picks always win.</string>
+</resources>

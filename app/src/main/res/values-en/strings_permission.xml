@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="permission_title">Permissions</string>
+    <string name="permission_desc">System permissions required by the app\'s capabilities. Tap any item to open the system settings and grant or manage it. Status refreshes automatically when you come back.</string>
+    <string name="permission_granted">Granted</string>
+    <string name="permission_not_granted">Not granted</string>
+    <string name="permission_not_available">Unavailable</string>
+    <string name="permission_not_installed">Not installed</string>
+    <string name="permission_runtime">Granted on use</string>
+    <string name="permission_go">Open</string>
+    <string name="permission_go_enable">Enable</string>
+    <string name="permission_cannot_open">Unable to open system settings</string>
+
+    <string name="perm_notification_name">Notifications</string>
+    <string name="perm_notification_desc">Used for the foreground service notification so the app keeps running in the background</string>
+    <string name="perm_storage_name">Storage</string>
+    <string name="perm_storage_desc">Used to read files you send, and to save downloads and screenshots</string>
+    <string name="perm_accessibility_name">Accessibility service</string>
+    <string name="perm_accessibility_desc">Used to read and operate the phone UI for automation tasks and phone control</string>
+    <string name="perm_notification_listener_name">Notification access</string>
+    <string name="perm_notification_listener_desc">Used to read system notifications so Ximora can see their content</string>
+    <string name="perm_overlay_name">Display over other apps</string>
+    <string name="perm_overlay_desc">Used to show the floating window and operation confirmation dialog above other apps</string>
+    <string name="perm_battery_name">Ignore battery optimizations</string>
+    <string name="perm_battery_desc">Prevents the system from killing the app in the background so scheduled tasks run on time</string>
+    <string name="perm_shizuku_name">Shizuku</string>
+    <string name="perm_shizuku_desc">Grants ADB-level privileges via Shizuku for higher automation success rates</string>
+    <string name="perm_projection_name">Screen projection</string>
+    <string name="perm_projection_desc">Used for screen mirroring and screen capture. Requires re-consenting to the system dialog after each restart</string>
+
+</resources>

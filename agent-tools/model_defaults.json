@@ -1,0 +1,1001 @@
+{
+  "version": 2,
+  "updated_at": "2026-11-20",
+  "rules": [
+    {
+      "match": [
+        "gpt-5.5-pro"
+      ],
+      "context": 1050000,
+      "output": 128000,
+      "thinking_levels": [
+        "medium",
+        "high",
+        "xhigh"
+      ]
+    },
+    {
+      "match": [
+        "gpt-5.5"
+      ],
+      "context": 1050000,
+      "output": 128000,
+      "thinking_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ]
+    },
+    {
+      "match": [
+        "gpt-5.4"
+      ],
+      "context": 1000000,
+      "output": 128000,
+      "thinking_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ]
+    },
+    {
+      "match": [
+        "gpt-5.1"
+      ],
+      "context": 400000,
+      "output": 128000,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gpt-5"
+      ],
+      "context": 400000,
+      "output": 128000,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gpt-4.1"
+      ],
+      "context": 1047576,
+      "output": 32768,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gpt-4o"
+      ],
+      "context": 128000,
+      "output": 16384,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "o4"
+      ],
+      "context": 200000,
+      "output": 100000,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "o3"
+      ],
+      "context": 200000,
+      "output": 100000,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "o1"
+      ],
+      "context": 200000,
+      "output": 100000,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gpt-4.5"
+      ],
+      "context": 128000,
+      "output": 16384,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gpt-oss"
+      ],
+      "context": 131072,
+      "output": 32768,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gpt-4-turbo"
+      ],
+      "context": 128000,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gpt-4"
+      ],
+      "context": 8192,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gpt-3.5"
+      ],
+      "context": 16385,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "claude-opus-4.8"
+      ],
+      "context": 1000000,
+      "output": 128000,
+      "thinking_levels": [
+        "adaptive"
+      ]
+    },
+    {
+      "match": [
+        "claude-sonnet-4.6"
+      ],
+      "context": 1000000,
+      "output": 64000,
+      "thinking_levels": [
+        "adaptive"
+      ]
+    },
+    {
+      "match": [
+        "claude-haiku-4.5"
+      ],
+      "context": 200000,
+      "output": 64000,
+      "thinking_levels": [
+        "extended"
+      ]
+    },
+    {
+      "match": [
+        "claude-opus-4.6"
+      ],
+      "context": 200000,
+      "output": 64000,
+      "thinking_levels": [
+        "adaptive"
+      ]
+    },
+    {
+      "match": [
+        "claude-opus-4.5"
+      ],
+      "context": 200000,
+      "output": 64000,
+      "thinking_levels": [
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "claude-opus-4"
+      ],
+      "context": 200000,
+      "output": 64000,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "claude-sonnet-4"
+      ],
+      "context": 200000,
+      "output": 64000,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "claude-3-7"
+      ],
+      "context": 200000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "claude-3-5"
+      ],
+      "context": 200000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "claude-3"
+      ],
+      "context": 200000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "claude"
+      ],
+      "context": 200000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gemini-3.1-pro"
+      ],
+      "context": 1048576,
+      "output": 65536,
+      "thinking_levels": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gemini-3-pro"
+      ],
+      "context": 1000000,
+      "output": 65536,
+      "thinking_levels": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gemini-2.5"
+      ],
+      "context": 1000000,
+      "output": 65536,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gemini-2.0",
+        "thinking"
+      ],
+      "context": 1000000,
+      "output": 65536,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "gemini-2.0"
+      ],
+      "context": 1000000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gemini-1.5"
+      ],
+      "context": 1000000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gemma-4"
+      ],
+      "context": 256000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gemma-3"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gemini"
+      ],
+      "context": 1000000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "gemma"
+      ],
+      "context": 1000000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "deepseek-v4.1-flash"
+      ],
+      "context": 1000000,
+      "output": 384000,
+      "thinking_levels": [
+        "low",
+        "high",
+        "max"
+      ]
+    },
+    {
+      "match": [
+        "deepseek-v4-flash"
+      ],
+      "context": 1000000,
+      "output": 384000,
+      "thinking_levels": [
+        "low",
+        "high",
+        "max"
+      ]
+    },
+    {
+      "match": [
+        "deepseek-v4-pro"
+      ],
+      "context": 1000000,
+      "output": 384000,
+      "thinking_levels": [
+        "low",
+        "high",
+        "max"
+      ]
+    },
+    {
+      "match": [
+        "deepseek-r1"
+      ],
+      "context": 128000,
+      "output": 65536,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "deepseek-reasoner"
+      ],
+      "context": 128000,
+      "output": 65536,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "deepseek-v3"
+      ],
+      "context": 128000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "deepseek"
+      ],
+      "context": 128000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "qwen3.5-plus"
+      ],
+      "context": 1000000,
+      "output": 65536,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "qwen3.5-max"
+      ],
+      "context": 1000000,
+      "output": 65536,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "qwen3.5-flash"
+      ],
+      "context": 1000000,
+      "output": 32768,
+      "thinking_levels": [
+        "default",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "qwen3",
+        "instruct"
+      ],
+      "context": 131072,
+      "output": 32768,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "qwen3"
+      ],
+      "context": 131072,
+      "output": 32768,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "qwen-long"
+      ],
+      "context": 10000000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "qwen"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "kimi-k3"
+      ],
+      "context": 1000000,
+      "output": 32768,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "kimi-k2.6"
+      ],
+      "context": 256000,
+      "output": 32768,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "kimi-k2.5"
+      ],
+      "context": 256000,
+      "output": 16384,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "kimi"
+      ],
+      "context": 256000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "moonshot"
+      ],
+      "context": 128000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "glm-5.3-flash"
+      ],
+      "context": 1000000,
+      "output": 128000,
+      "thinking_levels": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "glm-5.3"
+      ],
+      "context": 1000000,
+      "output": 128000,
+      "thinking_levels": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "glm-5.1"
+      ],
+      "context": 200000,
+      "output": 128000,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "glm-5"
+      ],
+      "context": 200000,
+      "output": 131072,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "glm-4.6"
+      ],
+      "context": 204800,
+      "output": 131072,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "glm-4.5"
+      ],
+      "context": 131072,
+      "output": 98304,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "glm-z1"
+      ],
+      "context": 131072,
+      "output": 32768,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "glm"
+      ],
+      "context": 128000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "minimax-m3"
+      ],
+      "context": 524000,
+      "output": 524288,
+      "thinking_levels": [
+        "adaptive"
+      ]
+    },
+    {
+      "match": [
+        "minimax-m2.1"
+      ],
+      "context": 204800,
+      "output": 65536,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "minimax-m2"
+      ],
+      "context": 204800,
+      "output": 65536,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "minimax"
+      ],
+      "context": 245760,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "grok-4.7"
+      ],
+      "context": 500000,
+      "output": 200000,
+      "thinking_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ]
+    },
+    {
+      "match": [
+        "grok-4.6"
+      ],
+      "context": 500000,
+      "output": 200000,
+      "thinking_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ]
+    },
+    {
+      "match": [
+        "grok-3-mini"
+      ],
+      "context": 131072,
+      "output": 16384,
+      "thinking_levels": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "match": [
+        "grok-3"
+      ],
+      "context": 131072,
+      "output": 16384,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "grok"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "llama-4-scout"
+      ],
+      "context": 10000000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "llama-4-maverick"
+      ],
+      "context": 1048576,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "llama-3.3"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "llama-3.2"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "llama-3.1"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "llama"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "mistral-large-4"
+      ],
+      "context": 1000000,
+      "output": 262144,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "mistral-large-3"
+      ],
+      "context": 262144,
+      "output": 32000,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "mixtral"
+      ],
+      "context": 65536,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "mistral"
+      ],
+      "context": 32768,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "command-a-plus"
+      ],
+      "context": 128000,
+      "output": 64000,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "command-a-reasoning"
+      ],
+      "context": 256000,
+      "output": 8192,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "command-a"
+      ],
+      "context": 256000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "command-r"
+      ],
+      "context": 128000,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "command"
+      ],
+      "context": 128000,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "phi-4-mini"
+      ],
+      "context": 131072,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "phi-4-reasoning"
+      ],
+      "context": 32768,
+      "output": 4096,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "phi-4"
+      ],
+      "context": 16384,
+      "output": 16384,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "phi"
+      ],
+      "context": 131072,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "step-3"
+      ],
+      "context": 65536,
+      "output": 8192,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "step-2"
+      ],
+      "context": 16384,
+      "output": 4096,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "step"
+      ],
+      "context": 32768,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "ernie-4.5"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "ernie"
+      ],
+      "context": 128000,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "doubao-seed"
+      ],
+      "context": 262144,
+      "output": 16384,
+      "thinking_levels": [
+        "default"
+      ]
+    },
+    {
+      "match": [
+        "hunyuan"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "doubao"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "spark"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "yi-"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "baichuan"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    },
+    {
+      "match": [
+        "nemotron"
+      ],
+      "context": 131072,
+      "output": 8192,
+      "thinking_levels": []
+    }
+  ]
+}

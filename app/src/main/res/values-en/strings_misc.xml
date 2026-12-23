@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_exit_title">Exit app?</string>
+    <string name="app_exit_message">Are you sure you want to exit %1$s?</string>
+    <string name="app_exit_confirm">Exit</string>
+
+    <string name="memory_title">Long-term Memory</string>
+    <string name="memory_summary_section">Memory Summary</string>
+    <string name="memory_summary_count">%1$d / %2$d chars</string>
+    <string name="memory_summary_updated_at">Updated %1$s</string>
+    <string name="memory_summary_never">Not summarized yet</string>
+    <string name="memory_summary_empty">No summary yet. Once Ximora picks up details during a conversation, you can organize them into a summary here with one tap — or just edit it yourself.</string>
+    <string name="memory_summary_hint">Ximora decides on its own what is worth remembering. Once there are %1$d or more scattered memories, tap "Summarize Now" to fold them into the summary and remove the ones already covered.</string>
+    <string name="memory_summary_edit">Edit</string>
+    <string name="memory_summary_consolidating">Summarizing…</string>
+    <string name="memory_summary_consolidate_now">Summarize Now</string>
+    <string name="memory_summary_toast_nothing">No memories to summarize</string>
+    <string name="memory_summary_toast_incomplete">Summary incomplete. Please try again later.</string>
+    <string name="memory_summary_toast_done_cleaned">Summary updated, %1$d scattered memories cleared</string>
+    <string name="memory_summary_toast_done">Summary updated</string>
+    <string name="memory_summary_toast_failed">Summary failed: %1$s</string>
+    <string name="memory_summary_unknown_error">Unknown error</string>
+    <string name="memory_scattered_section">Scattered Memories</string>
+    <string name="memory_scattered_count">%1$d in total</string>
+    <string name="memory_clear_all">Clear All</string>
+    <string name="memory_disabled_notice">Long-term memory is off, so Ximora will not record anything new. You can turn it back on under "Settings - Long-term Memory".</string>
+    <string name="memory_empty">No scattered memories yet. Once "Long-term Memory" is on, Ximora will decide on its own what to remember about you.</string>
+    <string name="memory_delete_title">Delete Memory</string>
+    <string name="memory_delete_message">Delete "%1$s"?\nIf this fact also appears in the summary it will be removed there too; otherwise it will still show up in Ximora\'s context. This cannot be undone.</string>
+    <string name="memory_delete">Delete</string>
+    <string name="memory_cancel">Cancel</string>
+    <string name="memory_clear_title">Clear All Memories</string>
+    <string name="memory_clear_message">Clear all memories and the summary? This cannot be undone, and Ximora will no longer recall this information.</string>
+    <string name="memory_clear_confirm">Clear</string>
+    <string name="memory_summary_edit_title">Edit Memory Summary</string>
+    <string name="memory_summary_edit_label">Summary content (leave empty to clear)</string>
+    <string name="memory_summary_edit_counter">%1$d / %2$d chars</string>
+    <string name="memory_save">Save</string>
+    <string name="memory_edit_title">Edit Memory</string>
+    <string name="memory_edit_label">Memory content</string>
+    <string name="memory_edit_max_chars">Up to %1$d chars</string>
+    <string name="memory_add">Add Memory</string>
+    <string name="memory_add_title">Add Memory</string>
+    <string name="memory_add_duplicate">This memory already exists (or duplicates an existing one)</string>
+    <string name="memory_skill_section">Screen Skills</string>
+    <string name="memory_skill_empty">Nothing recorded yet. Skills Ximora learns while operating the phone will appear here.</string>
+    <string name="memory_skill_add">Add Skill</string>
+    <string name="memory_skill_add_title">Add Screen Skill</string>
+    <string name="memory_skill_edit_title">Edit Screen Skill</string>
+    <string name="memory_skill_app">App (name or package, optional)</string>
+    <string name="memory_skill_goal">Goal</string>
+    <string name="memory_skill_steps">Steps (one per line)</string>
+    <string name="memory_skill_delete_title">Delete Screen Skill</string>
+    <string name="memory_skill_delete_message">Delete "%1$s"? Similar operations will no longer consult it.</string>
+    <string name="memory_skill_clear_title">Clear Screen Skills</string>
+    <string name="memory_skill_clear_message">Clear all screen skills? This cannot be undone, and Ximora will no longer have these how-tos to consult for similar operations.</string>
+    <string name="memory_skill_off_notice">Phone operation is off: no new skills will be recorded, but existing ones are still consulted.</string>
+    <string name="memory_back">Back</string>
+
+    <string name="font_follow_system">Follow system</string>
+    <string name="font_oss_not_configured">Font server not configured yet: change FONT_OSS_BASE_URL (FontSettings.kt) to your own OSS address, then upload fonts with agent-tools/manager.py</string>
+    <string name="font_picker_title">Apply Font</string>
+    <string name="font_manifest_error">Could not load the manifest: check the network, the OSS address and public-read permission, then tap "Refresh" to retry</string>
+    <string name="font_manifest_loading">Loading manifest…</string>
+    <string name="font_manifest_empty">The manifest is empty: upload fonts with agent-tools/manager.py</string>
+    <string name="font_category_uncategorized">Uncategorized</string>
+    <string name="font_downloading">Downloading %1$s</string>
+    <string name="font_downloaded">Downloaded</string>
+    <string name="font_download">Download</string>
+    <string name="font_refresh_list">Refresh Font List</string>
+    <string name="font_installed_section">Installed Fonts</string>
+    <string name="font_installed_empty">No fonts installed yet</string>
+    <string name="font_preview_sample">Ximora Aa Bb 123</string>
+    <string name="font_online_tip">Tip: online fonts must be downloaded before you can preview them. Some fonts only include Latin glyphs, so Chinese text falls back to the system font.</string>
+    <string name="font_done">Done</string>
+    <string name="font_selected">Selected</string>
+    <string name="font_delete">Delete font</string>
+    <string name="font_toast_downloaded">Downloaded and applied "%1$s"</string>
+    <string name="font_toast_download_failed">Download failed. Check the network and the font server configuration.</string>
+
+    <string name="bg_editor_title">Adjust Background</string>
+    <string name="bg_editor_hint">Drag to reposition (the image follows your finger); pinch or use the slider to zoom: 100% fills the frame, zoom out to see the whole image</string>
+    <string name="bg_editor_scale_label">Zoom</string>
+    <string name="bg_editor_reset">Recenter (100% Size)</string>
+    <string name="bg_editor_cancel">Cancel</string>
+    <string name="bg_editor_save">Save</string>
+
+    <string name="log_title">Runtime Logs</string>
+    <string name="log_refresh">Refresh</string>
+    <string name="log_export">Export</string>
+    <string name="log_clear">Clear</string>
+    <string name="log_stats">%1$d lines / %2$d chars</string>
+    <string name="log_empty">No logs yet</string>
+    <string name="log_back">Back</string>
+
+    <string name="md_code_lines">%1$d lines</string>
+    <string name="md_code_expand_block">Expand code block</string>
+    <string name="md_code_collapse_block">Collapse code block</string>
+    <string name="md_code_expand_hint">Tap to expand %1$d lines of code</string>
+    <string name="md_table_expand_all">Expand all %1$d rows</string>
+    <string name="md_table_collapse">Collapse</string>
+
+    <string name="att_default_image_name">Image</string>
+    <string name="att_default_file_name">File</string>
+
+    <string name="ask_other_option">Other</string>
+
+    <string name="avatar_model_desc">Model avatar</string>
+
+    <string name="ui_style_flat">Minimal Blue</string>
+    <string name="ui_style_neumorphic">Neumorphic</string>
+    <string name="ui_style_flat_desc">Clean white surfaces, clear blue actions and fine dividers for focused, efficient reading.</string>
+    <string name="ui_style_neumorphic_desc">Low-saturation tonal surfaces, generous corners and dual soft shadows for raised and inset controls.</string>
+
+    <string name="settings_section_offline_models">Offline models</string>
+    <string name="settings_speech_model_title">Offline voice input</string>
+    <string name="settings_speech_model_desc">A 25MB streaming model for fully offline recognition. No network required once imported.</string>
+    <string name="settings_speech_model_standard">Standard model</string>
+    <string name="settings_speech_model_standard_summary">25MB · Lightweight, low-latency streaming</string>
+    <string name="settings_speech_model_high">High-accuracy model</string>
+    <string name="settings_speech_model_high_summary">155MB · More accurate, may be slower on low-end devices</string>
+    <string name="settings_speech_model_active_tag">In use</string>
+    <string name="settings_speech_model_ready">Imported: %1$s</string>
+    <string name="settings_speech_model_missing">No speech model imported</string>
+    <string name="settings_speech_model_remote">Online version: %1$s</string>
+    <string name="settings_model_import">Import model</string>
+    <string name="settings_model_download">Download</string>
+    <string name="settings_model_importing">Importing…</string>
+    <string name="settings_model_downloading">Downloading %1$d%%</string>
+    <string name="settings_model_import_failed">Import failed: %1$s</string>
+    <string name="settings_voice_test">Test voice input</string>
+    <string name="settings_voice_test_hint">Last result: %1$s</string>
+
+    <string name="ui_anim_full">Standard</string>
+    <string name="ui_anim_reduced">Reduced</string>
+    <string name="ui_anim_off">Off</string>
+
+    <string name="chat_saved_as_task">Saved as a task. Set a schedule for it on the Tasks page.</string>
+    <string name="chat_error_server_busy">The server is busy. Please try again later.</string>
+
+    <string name="task_notice_stopped">Step stopped</string>
+    <string name="task_notice_trigger_cleared">Trigger removed</string>
+    <string name="task_notice_trigger_set">Trigger set: %1$s</string>
+    <string name="task_notice_done">Task completed: %1$s</string>
+    <string name="task_notice_blocked">Task needs your confirmation: %1$s</string>
+    <string name="task_notice_failed">This step failed: %1$s</string>
+    <string name="task_notice_step_done">Step finished: %1$s</string>
+    <string name="task_preview_file_missing">(The file does not exist or the name is invalid)</string>
+    <string name="task_preview_too_large">(The file is large (around %1$d KB). Export it and open it in another app instead.)</string>
+    <string name="task_preview_binary">(Binary or non-UTF-8 content cannot be previewed; export it to view the file.)</string>
+    <string name="task_export_done">Exported to %1$s</string>
+    <string name="task_export_failed">Export failed (the file is missing or storage is unavailable)</string>
+
+    <string name="confirm_op_title">Confirm action</string>
+    <string name="confirm_op_always_hint">\"Always allow this session\" lasts only while the app is running; re-authorization is required after restart.</string>
+    <string name="confirm_op_allow_once">Allow once</string>
+    <string name="confirm_op_allow_session">Always allow this session</string>
+    <string name="confirm_op_deny">Deny</string>
+    <string name="confirm_op_run_once">Run this time</string>
+    <string name="confirm_op_run_always">Always allow this session</string>
+    <string name="confirm_op_run_deny">Deny this run</string>
+    <string name="copy_file_confirm_title">Allow file copy?</string>
+    <string name="copy_file_confirm_message">The model wants to copy this file into the workspace of this chat so it can read the content:\n\nFrom: %1$s\nSize: %2$s\nTo: %3$s</string>
+
+    <string name="ann_known">Got it</string>
+    <string name="announcement_fetch_failed_title">Failed to load announcements</string>
+    <string name="announcement_fetch_failed_message">Could not fetch announcements. Please check your network and tap Retry.</string>
+    <string name="announcement_retry">Retry</string>
+    <string name="ann_hide_today">Don\'t show today</string>
+    <string name="ann_hide_forever">Don\'t show again</string>
+
+    <string name="force_update_title">Mandatory update available</string>
+    <string name="force_update_must">You must update to the new version to keep using the app.</string>
+    <string name="force_update_install">Update now</string>
+    <string name="force_update_skip">Skip for now</string>
+</resources>

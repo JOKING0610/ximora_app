@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="task_title">Tasks</string>
+    <string name="settings_reply_notify_enabled">Notify on reply completion</string>
+    <string name="settings_reply_notify_enabled_sub">Send a system notification when the model finishes replying or asks you a question</string>
+    <string name="task_back">Back</string>
+    <string name="task_new">New task</string>
+    <string name="task_empty">No tasks yet. Create one: write a prompt, pick a time, and it will be sent into a chat as a message when due, then handled by a normal conversation. You can also save a chat message as a task.</string>
+    <string name="task_create">Create</string>
+    <string name="task_edit">Edit task</string>
+    <string name="task_save">Save</string>
+    <string name="task_delete_title">Delete task?</string>
+    <string name="task_delete_desc">\"%1$s\" and its run history will be deleted too.</string>
+    <string name="task_delete">Delete</string>
+    <string name="task_cancel">Cancel</string>
+
+    <string name="task_title_label">Title (optional, max 20 chars)</string>
+    <string name="task_prompt_label">Prompt (sent into a chat as a message when due)</string>
+    <string name="task_schedule_section">When to run</string>
+
+    <string name="task_schedule_manual">Manual only</string>
+    <string name="task_schedule_once">One-time %1$s</string>
+    <string name="task_schedule_daily">Daily %1$s</string>
+    <string name="task_schedule_weekly">Every %1$s at %2$s</string>
+    <string name="task_schedule_weekday">Weekdays %1$s</string>
+    <string name="task_schedule_interval">Every %1$d days at %2$s</string>
+    <string name="task_schedule_cron">cron: %1$s</string>
+    <string name="task_schedule_manual_desc">Never runs automatically; tap \"Run now\" on the task page.</string>
+    <string name="task_next_fire">Next run: %1$s</string>
+    <string name="task_never_fire">Will not run automatically</string>
+    <string name="task_last_fired">Last run: %1$s</string>
+    <string name="task_never_fired">Never run</string>
+    <string name="task_enabled">Run automatically</string>
+    <string name="task_status_off">Paused</string>
+    <string name="task_status_once_done">Completed</string>
+    <string name="task_status_once_expired">Expired (time has passed)</string>
+    <string name="task_run_now">Run now</string>
+    <string name="task_open_session">View chat</string>
+
+    <string name="task_detail_prompt">Prompt</string>
+    <string name="task_detail_created">Created %1$s</string>
+    <string name="task_detail_updated">Updated %1$s</string>
+    <string name="task_detail_runs">Run history</string>
+    <string name="task_detail_runs_empty">No runs yet. They will appear here when the task is due or you tap \"Run now\".</string>
+    <string name="task_run_manual">Manual</string>
+    <string name="task_run_status_delivered">Sent</string>
+    <string name="task_run_status_queued">Queued</string>
+    <string name="task_run_status_failed">Failed</string>
+    <string name="task_run_status_skipped">Skipped</string>
+
+    <string name="task_trigger_title">Task settings: %1$s</string>
+    <string name="task_trigger_manual">Manual</string>
+    <string name="task_trigger_cron">Scheduled</string>
+    <string name="task_trigger_once">One-time</string>
+    <string name="task_preset_daily">Daily</string>
+    <string name="task_preset_weekly">Weekly</string>
+    <string name="task_preset_weekday">Weekdays</string>
+    <string name="task_preset_interval">Interval</string>
+    <string name="task_once_today">Today</string>
+    <string name="task_once_tomorrow">Tomorrow</string>
+    <string name="task_once_pick_date">Pick date</string>
+    <string name="task_once_future_hint">Please choose a future time</string>
+    <string name="task_time_label">Time</string>
+    <string name="task_interval_label">Interval days (2-30, every N days)</string>
+    <string name="task_weekday_labels">Mon,Tue,Wed,Thu,Fri,Sat,Sun</string>
+    <string name="task_cron_invalid">Invalid cron expression</string>
+    <string name="task_cron_next">Next run: %1$s</string>
+    <string name="task_cron_never">No matching time within the next two months</string>
+    <string name="task_custom_hint">Saved custom cron expression (kept read-only); choosing manual or a recurring preset will overwrite it.</string>
+
+    <string name="task_notice_created">Task created</string>
+    <string name="task_notice_saved">Task saved</string>
+    <string name="task_notice_deleted">Task deleted</string>
+    <string name="task_notice_delivered">Sent to chat</string>
+    <string name="task_notice_queued">Task queued; it will be sent when the app is available</string>
+    <string name="task_notice_missing">Task not found</string>
+    <string name="task_save_failed">Save failed: %1$s</string>
+
+    <string name="task_notify_due">Task due: %1$s. Tap to view and run.</string>
+
+</resources>

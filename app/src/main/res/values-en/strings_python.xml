@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_section_python_runtime">Python Runtime Pack</string>
+    <string name="settings_python_runtime_title">Python Runtime Pack</string>
+    <string name="settings_python_runtime_sub">Skill .py scripts require this runtime (zip import or online install, not bundled). python_run works only after import.</string>
+    <string name="settings_python_runtime_import">Import zip</string>
+    <string name="settings_python_runtime_install">Install online</string>
+    <string name="settings_python_runtime_delete">Delete runtime</string>
+    <string name="settings_python_runtime_delete_confirm">Delete the Python runtime? Skill .py scripts will no longer run until you re-import.</string>
+    <string name="settings_python_runtime_deleted">Runtime deleted</string>
+    <string name="settings_python_runtime_progress">Downloading %1$d%%</string>
+    <string name="settings_python_runtime_import_failed">Import failed: %1$s</string>
+    <string name="settings_python_runtime_install_failed">Install failed: %1$s</string>
+    <string name="settings_python_runtime_check_update">Check update</string>
+    <string name="settings_python_runtime_update_checking">Checking for updates…</string>
+    <string name="settings_python_runtime_update_found">New version %1$s</string>
+    <string name="settings_python_runtime_update_latest">Up to date %1$s</string>
+    <string name="settings_python_runtime_update_failed">Update check failed, please retry</string>
+    <string name="settings_python_runtime_install_remote">Install %1$s from server</string>
+    <string name="settings_python_runtime_install_update">Install new version</string>
+    <string name="settings_python_runtime_redownload">Re-download</string>
+    <string name="settings_python_runtime_ready_hint">Runtime ready; python_run can run skill .py scripts</string>
+    <string name="settings_python_runtime_not_ready_hint">Import or install the runtime to run Python</string>
+
+    <string name="settings_node_runtime_install_update">Install new version</string>
+    <string name="settings_node_runtime_redownload">Re-download</string>
+    <string name="settings_node_runtime_ready_hint">Runtime ready; the web service is available</string>
+    <string name="settings_node_runtime_not_ready_hint">Import or install the runtime to enable the web service</string>
+
+    <string name="python_run_confirm_title">Run Python</string>
+    <string name="python_run_confirm_message">About to run: %1$s\n\nPython code can access files and network permitted by the runtime. Run it?</string>
+
+</resources>

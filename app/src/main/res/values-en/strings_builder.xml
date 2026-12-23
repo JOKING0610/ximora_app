@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="builder_toolchain_title">App Dev Extension Pack</string>
+    <string name="builder_toolchain_state_ready">Installed</string>
+    <string name="builder_toolchain_state_not_installed">Not installed</string>
+    <string name="builder_toolchain_state_installing">Installing</string>
+    <string name="builder_toolchain_state_incomplete">Incomplete</string>
+    <string name="builder_toolchain_version">Version: %1$s</string>
+    <string name="builder_toolchain_missing">Missing: %1$s</string>
+    <string name="builder_toolchain_abi_mismatch">ABI mismatch: %1$s</string>
+    <string name="builder_toolchain_compose_ready">Compose: ready</string>
+    <string name="builder_toolchain_compose_missing">Compose: not provided (this extension pack has no Compose components)</string>
+    <string name="builder_toolchain_install">Install</string>
+    <string name="builder_toolchain_redownload">Re-download &amp; install</string>
+    <string name="builder_toolchain_checking">Checking</string>
+    <string name="builder_toolchain_loading">Reading extension pack status… (first start after install finishes self-check, ~1 min)</string>
+    <string name="builder_toolchain_install_update">Install new version</string>
+    <string name="builder_toolchain_delete">Delete</string>
+    <string name="builder_toolchain_delete_confirm">Delete the installed extension pack?</string>
+    <string name="builder_toolchain_progress">Downloading %1$d%%</string>
+    <string name="builder_toolchain_phase_verify">Verifying package…</string>
+    <string name="builder_toolchain_phase_extract">Extracting package…</string>
+    <string name="builder_toolchain_phase_preflight">Self-checking build tools… (up to a minute on first run)</string>
+    <string name="builder_toolchain_ready_hint">Extension pack is ready. Go back to chat and ask Ximora to build an app for you.</string>
+    <string name="builder_toolchain_not_ready_hint">Extension pack is not ready. Install it first.</string>
+
+    <string name="builder_toolchain_check_update">Check update</string>
+    <string name="builder_toolchain_update_checking">Checking for updates…</string>
+    <string name="builder_toolchain_update_found">New version found: %1$s</string>
+    <string name="builder_toolchain_update_latest">Up to date: %1$s</string>
+</resources>

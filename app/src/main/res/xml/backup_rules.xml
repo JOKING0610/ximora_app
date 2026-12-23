@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="custom_models.json"/>
+    <exclude domain="file" path="models.json"/>
+    <exclude domain="file" path="model_usage.json"/>
+</full-backup-content>

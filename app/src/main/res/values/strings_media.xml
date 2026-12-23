@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_create">创作</string>
+    <string name="create_title">创作</string>
+    <string name="create_tab_image">图片</string>
+    <string name="create_tab_video">视频</string>
+    <string name="create_model">当前模型：%1$s</string>
+    <string name="create_model_hint">使用当前对话模型的地址、密钥与模型名调用。若模型不支持图片/视频能力，请先在设置中切换到对应模型。</string>
+    <string name="create_prompt">提示词</string>
+    <string name="create_prompt_hint">描述你想要的画面…</string>
+    <string name="create_pick_image">选择参考图</string>
+    <string name="create_remove_image">移除</string>
+    <string name="create_size">尺寸</string>
+    <string name="create_count">数量</string>
+    <string name="create_seconds">时长（秒）</string>
+    <string name="create_aspect_ratio">画幅</string>
+    <string name="create_generate">生成</string>
+    <string name="create_generating">生成中…</string>
+    <string name="create_video_progress">视频生成中（%1$d%%）…</string>
+    <string name="create_empty_prompt">请先输入提示词</string>
+    <string name="create_result_images">生成结果</string>
+    <string name="create_result_videos">视频结果</string>
+    <string name="create_open_video">打开视频</string>
+    <string name="create_failed">生成失败：%1$s</string>
+    <string name="create_done_images">已生成 %1$d 张图片</string>
+    <string name="create_done_video">视频已生成</string>
+    <string name="model_category">模型类别</string>
+    <string name="model_category_chat">对话</string>
+    <string name="model_category_image">图片</string>
+    <string name="model_category_tts">语音</string>
+    <string name="model_category_video">视频</string>
+    <string name="model_category_smart">智能</string>
+    <string name="create_open_audio">播放</string>
+    <string name="create_model_with_category">当前模型：%1$s（%2$s）</string>
+    <string name="create_model_label">选择模型</string>
+    <string name="create_use_model">使用模型：%1$s（%2$s）</string>
+    <string name="create_category_unsupported">当前模型类别不支持该操作，请在设置中切换到图片或视频类别的模型。</string>
+</resources>

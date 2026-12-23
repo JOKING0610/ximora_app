@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="skill_store_entry">Skill Store</string>
+    <string name="skill_title">Skills</string>
+    <string name="skill_back">Back</string>
+    <string name="skill_tab_download">Discover</string>
+    <string name="skill_tab_manage">Manage</string>
+
+    <string name="skill_search_hint">Search skills…</string>
+    <string name="skill_search">Search</string>
+    <string name="skill_section_hot">Hot</string>
+    <string name="skill_section_featured">Featured</string>
+    <string name="skill_section_newest">Newest</string>
+    <string name="skill_section_recommended">Recommended</string>
+    <string name="skill_loading">Loading…</string>
+    <string name="skill_retry">Retry</string>
+    <string name="skill_refresh">Refresh</string>
+    <string name="skill_clear_search">Clear search</string>
+    <string name="skill_result_meta">%1$d skills · %2$d sources</string>
+    <string name="skill_error_title">Failed to load</string>
+    <string name="skill_empty_results">No matching skills</string>
+    <string name="skill_empty_results_desc">Try another keyword, or clear the search to browse the charts.</string>
+    <string name="skill_search_prompt">Search skills by keyword, or pick a list above to browse</string>
+    <string name="skill_search_prompt_desc">Mixed search across SkillHub and ClawHub, results alternate by source.</string>
+    <string name="skill_clawhub_no_showcase">ClawHub mirror has no charts; use search</string>
+
+    <string name="skill_install">Install</string>
+    <string name="skill_installed">Installed</string>
+    <string name="skill_detail">Details</string>
+    <string name="skill_delete">Delete</string>
+    <string name="skill_cancel">Cancel</string>
+    <string name="skill_close">Close</string>
+
+    <string name="skill_source_skillhub">SkillHub Community</string>
+    <string name="skill_source_clawhub">ClawHub CN Mirror</string>
+    <string name="skill_source_partial">Some sources failed: %1$s</string>
+
+    <string name="skill_detail_version">Version</string>
+    <string name="skill_detail_owner">Author</string>
+    <string name="skill_detail_security">Security report</string>
+    <string name="skill_detail_stars">Stars</string>
+    <string name="skill_detail_downloads">Downloads</string>
+    <string name="skill_detail_security_none">No security report</string>
+    <string name="skill_detail_compat">Compatibility</string>
+    <string name="skill_detail_changelog">Changelog</string>
+    <string name="skill_detail_files">Files</string>
+    <string name="skill_detail_preview">SKILL.md preview</string>
+    <string name="skill_detail_desc">Description</string>
+    <string name="skill_verified">Verified publisher</string>
+    <string name="skill_security_clean">Clean</string>
+    <string name="skill_security_suspicious">Suspicious</string>
+    <string name="skill_security_malicious">Malicious</string>
+
+    <string name="skill_compat_prompt">Prompt-only</string>
+    <string name="skill_compat_prompt_desc">Works with existing tools</string>
+    <string name="skill_compat_scripts">Has scripts</string>
+    <string name="skill_compat_scripts_desc">Scripts will not run here; prompts only</string>
+    <string name="skill_compat_python_scripts">Python scripts</string>
+    <string name="skill_compat_python_install_hint">Install the Python runtime pack if needed</string>
+    <string name="skill_compat_python_ready_desc">Python runtime installed; scripts can run via the python tool</string>
+    <string name="skill_compat_desktop">Desktop-only</string>
+    <string name="skill_compat_desktop_desc">Declared desktop-only; may not fully work here</string>
+    <string name="skill_compat_unknown">Unknown</string>
+
+    <string name="skill_install_title">Install skill</string>
+    <string name="skill_install_warning">Third-party skills only describe tool conventions and grant no new permissions; bundled scripts never auto-run. Install only if you trust the content.</string>
+    <string name="skill_install_confirm">Install</string>
+    <string name="skill_installing">Installing…</string>
+    <string name="skill_install_done">Installed: %1$s</string>
+    <string name="skill_install_failed">Install failed: %1$s</string>
+    <string name="skill_download_failed">Download failed: %1$s</string>
+
+    <string name="skill_manage_empty">Browse Discover, or import a local package.</string>
+    <string name="skill_manage_empty_title">No skills installed yet</string>
+    <string name="skill_manage_enabled">%1$d enabled</string>
+    <string name="skill_manage_updates_badge"> · %1$d updatable</string>
+    <string name="skill_go_download">Browse</string>
+    <string name="skill_import_local">Import local package (.zip)</string>
+    <string name="skill_import_local_desc">Works offline; enable or disable after import</string>
+    <string name="skill_import_done">Imported: %1$s</string>
+    <string name="skill_import_failed">Import failed: %1$s</string>
+    <string name="skill_delete_title">Delete skill</string>
+    <string name="skill_delete_desc">Delete \"%1$s\"? This cannot be undone.</string>
+    <string name="skill_view_content">View content</string>
+    <string name="skill_content_title">Skill content</string>
+    <string name="skill_source_local">Local</string>
+    <string name="skill_enabled_count">%1$d installed</string>
+
+    <string name="skill_check_updates">Check updates</string>
+    <string name="skill_checking_updates">Checking…</string>
+    <string name="skill_update_available">Update v%1$s</string>
+    <string name="skill_update">Update</string>
+    <string name="skill_updates_none">All skills are up to date</string>
+    <string name="skill_updates_found">%1$d update(s) available</string>
+    <string name="skill_updates_failed">Update check failed: %1$s</string>
+
+    <string name="skill_tool_install_title">Install skill</string>
+    <string name="skill_tool_install_message">%1$s\nVersion: %2$s | Source: %3$s\nCompatibility: %4$s\n\nThird-party skills only describe tool conventions and grant no new permissions; bundled scripts never auto-run. Install?</string>
+    <string name="skill_tool_install_denied">The user denied this skill install; nothing was installed. Do not retry; suggest browsing the Skill Store instead.</string>
+
+</resources>

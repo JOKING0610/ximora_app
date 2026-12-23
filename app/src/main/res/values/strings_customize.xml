@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="customize_bubble_colors">聊天气泡颜色</string>
+    <string name="customize_bubble_user">用户气泡</string>
+    <string name="customize_bubble_assistant">助手气泡</string>
+    <string name="customize_bubble_error">错误气泡</string>
+    <string name="customize_bubble_follow_theme">跟随主题</string>
+    <string name="customize_bubble_clear">恢复跟随主题</string>
+    <string name="customize_bubble_user_sub">你在对话中发送的消息气泡</string>
+    <string name="customize_bubble_assistant_sub">星梦回复的消息气泡</string>
+    <string name="customize_bubble_error_sub">出错消息的气泡</string>
+
+    <string name="bubble_style_title">对话气泡样式</string>
+    <string name="bubble_style_filled">标准</string>
+    <string name="bubble_style_outline">描边</string>
+    <string name="bubble_style_off">关闭</string>
+    <string name="bubble_style_filled_desc">消息与思考过程、工具调用等卡片显示为带底色的气泡/软面卡，圆角跟随上方「形状」设置。</string>
+    <string name="bubble_style_outline_desc">消息与思考过程、工具调用等卡片底色透明，只留一圈细描边；用户气泡用主色描边以区分左右。</string>
+    <string name="bubble_style_off_desc">不显示气泡：消息只剩纯文字，底色与描边都不再出现；思考过程、工具调用等卡片同样如此。</string>
+    <string name="bubble_style_off_color_note">已关闭气泡样式，下方气泡颜色暂不生效。</string>
+
+    <string name="customize_pick_bubble_color">选择气泡颜色</string>
+    <string name="customize_pick_theme_color">选择主题色</string>
+    <string name="customize_pick_font_color">选择字体颜色</string>
+    <string name="customize_color_restore_default">恢复默认</string>
+    <string name="customize_color_selected">已选择</string>
+
+    <string name="customize_palette_confirm">使用此颜色</string>
+    <string name="customize_palette_hex_label">十六进制</string>
+    <string name="customize_palette_hex_hint">6 位十六进制，如 2563EB</string>
+    <string name="customize_palette_hex_invalid">格式不对：需要 6 位十六进制（0-9、A-F）</string>
+    <string name="customize_palette_presets">预设颜色</string>
+
+    <string name="customize_font_color">字体颜色</string>
+    <string name="customize_font_color_sub">影响应用内正文与标题文字颜色</string>
+    <string name="customize_dynamic_font_color">同步调整文字颜色</string>
+    <string name="customize_dynamic_font_color_sub">动态取色开启时，文字颜色随壁纸主色一起调整；已手动设置的字体颜色优先</string>
+    <string name="customize_dynamic_font_color_needs_background">先在「个性化 → 应用背景」设置壁纸（图片 / GIF / 视频均可），文字颜色才会跟着它的主色走</string>
+    <string name="font_color_source_manual">手动设置</string>
+    <string name="font_color_source_dynamic">壁纸动态</string>
+    <string name="font_color_source_theme">跟随主题</string>
+    <string name="font_color_manual_priority_note">已设手动字体色，当前优先于壁纸派生色</string>
+
+    <string name="color_sky_blue">天空蓝</string>
+    <string name="color_lake_green">湖水绿</string>
+    <string name="color_mint_green">薄荷绿</string>
+    <string name="color_matcha_green">抹茶绿</string>
+    <string name="color_orange">橘子橙</string>
+    <string name="color_coral">珊瑚橙</string>
+    <string name="color_amber_yellow">琥珀黄</string>
+    <string name="color_lemon_yellow">柠檬黄</string>
+    <string name="color_cherry_red">樱桃红</string>
+    <string name="color_rose_pink">玫瑰粉</string>
+    <string name="color_rose_light">玫红</string>
+    <string name="color_sakura_pink">樱花粉</string>
+    <string name="color_grape_purple">葡萄紫</string>
+    <string name="color_indigo">靛蓝</string>
+    <string name="color_brand_blue">宝蓝</string>
+    <string name="color_graphite_gray">石墨灰</string>
+
+    <string name="color_graphite_black">石墨黑</string>
+    <string name="color_carbon_black">碳黑</string>
+    <string name="color_ink_black">墨黑</string>
+    <string name="color_slate_gray">石板灰</string>
+    <string name="color_silver_gray">银灰</string>
+    <string name="color_navy_blue">藏蓝</string>
+    <string name="color_dark_green">墨绿</string>
+    <string name="color_wine_red">酒红</string>
+    <string name="color_deep_purple">深紫</string>
+    <string name="color_coffee_brown">咖啡棕</string>
+
+    <string name="color_cyan">天青色</string>
+    <string name="color_lavender">薰衣草紫</string>
+    <string name="color_light_green">嫩绿</string>
+    <string name="color_light_yellow">浅黄</string>
+    <string name="color_ivory_white">米白</string>
+    <string name="color_pure_white">纯白</string>
+
+    <string name="dynamic_color_preview">当前动态主题色</string>
+    <string name="dynamic_color_preview_sub">开启后从应用背景（图片 / GIF / 视频）提取主色与画面中真实存在的辅助色，再按角色给按钮、容器、描边与界面底色定调；左起依次为主色、辅助色、强调色</string>
+    <string name="dynamic_color_preview_sub_system">未设置应用背景，当前取系统壁纸配色，同样按角色给按钮、容器、描边与界面底色定调</string>
+    <string name="dynamic_color_active">已启用</string>
+    <string name="dynamic_color_neutral_note">壁纸近乎无彩色（黑白灰），已保留风格自带主题色，只让界面底色与描边带上它的冷暖</string>
+    <string name="bubble_follows_dynamic">跟随动态主题色</string>
+
+    <string name="settings_section_ui_colors">界面元素配色</string>
+    <string name="ui_colors_sub">按界面区域分别指定颜色；未指定的槽位自动跟随主题，动态取色开启时按角色取壁纸配色</string>
+    <string name="ui_colors_dynamic_note">动态取色已开启：未手动指定的槽位会自动使用动态色调板里的对应角色色，手动指定优先。</string>
+    <string name="ui_colors_group_surface">表面层次</string>
+    <string name="ui_colors_group_text_border">文字与描边</string>
+    <string name="ui_color_page_bg">页面底色</string>
+    <string name="ui_color_page_bg_sub">铺满整个页面的最底层背景</string>
+    <string name="ui_color_surface">卡片与面板</string>
+    <string name="ui_color_surface_sub">卡片、浮层、菜单与助手气泡的底色</string>
+    <string name="ui_color_input_bar">输入区底色</string>
+    <string name="ui_color_input_bar_sub">聊天输入框与输入区的底色</string>
+    <string name="ui_color_top_bar">顶部栏底色</string>
+    <string name="ui_color_top_bar_sub">聊天顶栏与浏览器工具栏的底色</string>
+    <string name="ui_color_sub_text">次要文字</string>
+    <string name="ui_color_sub_text_sub">说明文字、时间戳与次要标签的颜色</string>
+    <string name="ui_color_border">描边与分割线</string>
+    <string name="ui_color_border_sub">卡片描边、输入框边线与分隔线（发丝线自动取淡一档）</string>
+    <string name="customize_pick_ui_color">选择「%1$s」颜色</string>
+
+</resources>

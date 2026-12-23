@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_apk_title">Built APK</string>
+    <string name="chat_apk_install">Install</string>
+    <string name="chat_apk_installing">Installing…</string>
+</resources>

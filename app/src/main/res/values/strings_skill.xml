@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="skill_store_entry">技能商店</string>
+    <string name="skill_title">技能管理</string>
+    <string name="skill_back">返回</string>
+    <string name="skill_tab_download">技能下载</string>
+    <string name="skill_tab_manage">技能管理</string>
+
+    <string name="skill_search_hint">搜索技能…</string>
+    <string name="skill_search">搜索</string>
+    <string name="skill_section_hot">热门</string>
+    <string name="skill_section_featured">精选</string>
+    <string name="skill_section_newest">最新</string>
+    <string name="skill_section_recommended">推荐</string>
+    <string name="skill_loading">加载中…</string>
+    <string name="skill_retry">重试</string>
+    <string name="skill_refresh">刷新</string>
+    <string name="skill_clear_search">清空搜索</string>
+    <string name="skill_result_meta">共 %1$d 个技能 · %2$d 个来源</string>
+    <string name="skill_error_title">加载失败</string>
+    <string name="skill_empty_results">没有匹配的技能</string>
+    <string name="skill_empty_results_desc">换个关键词试试，或清空搜索后从榜单里逛逛。</string>
+    <string name="skill_search_prompt">输入关键词搜索技能，或选择上方榜单浏览</string>
+    <string name="skill_search_prompt_desc">SkillHub 与 ClawHub 双源混合搜索，结果按来源交替展示。</string>
+    <string name="skill_clawhub_no_showcase">ClawHub 镜像无榜单，请用搜索</string>
+
+    <string name="skill_install">安装</string>
+    <string name="skill_installed">已安装</string>
+    <string name="skill_detail">详情</string>
+    <string name="skill_delete">删除</string>
+    <string name="skill_cancel">取消</string>
+    <string name="skill_close">关闭</string>
+
+    <string name="skill_source_skillhub">SkillHub 社区</string>
+    <string name="skill_source_clawhub">ClawHub 国内镜像</string>
+    <string name="skill_source_partial">部分来源失败：%1$s</string>
+
+    <string name="skill_detail_version">版本</string>
+    <string name="skill_detail_owner">作者</string>
+    <string name="skill_detail_security">安全报告</string>
+    <string name="skill_detail_stars">星标</string>
+    <string name="skill_detail_downloads">下载</string>
+    <string name="skill_detail_security_none">暂无安全报告</string>
+    <string name="skill_detail_compat">兼容性</string>
+    <string name="skill_detail_changelog">更新日志</string>
+    <string name="skill_detail_files">包内文件</string>
+    <string name="skill_detail_preview">SKILL.md 预览</string>
+    <string name="skill_detail_desc">简介</string>
+    <string name="skill_verified">认证发布者</string>
+    <string name="skill_security_clean">安全</string>
+    <string name="skill_security_suspicious">可疑</string>
+    <string name="skill_security_malicious">恶意</string>
+
+    <string name="skill_compat_prompt">纯提示词</string>
+    <string name="skill_compat_prompt_desc">可用现有工具直接落地</string>
+    <string name="skill_compat_scripts">含脚本</string>
+    <string name="skill_compat_scripts_desc">脚本本机不执行，仅提示词可参考</string>
+    <string name="skill_compat_python_scripts">含 Python 脚本</string>
+    <string name="skill_compat_python_install_hint">若需要请安装Python运行拓展包</string>
+    <string name="skill_compat_python_ready_desc">已安装 Python 运行拓展包，可通过 python 工具运行脚本</string>
+    <string name="skill_compat_desktop">限桌面</string>
+    <string name="skill_compat_desktop_desc">声明仅限桌面系统，本机可能无法完整执行</string>
+    <string name="skill_compat_unknown">未知</string>
+
+    <string name="skill_install_title">安装技能</string>
+    <string name="skill_install_warning">第三方技能仅描述工具协作约定，不授予新权限；包内脚本不会自动执行。请确认内容可信后再安装。</string>
+    <string name="skill_install_confirm">确认安装</string>
+    <string name="skill_installing">安装中…</string>
+    <string name="skill_install_done">已安装：%1$s</string>
+    <string name="skill_install_failed">安装失败：%1$s</string>
+    <string name="skill_download_failed">下载失败：%1$s</string>
+
+    <string name="skill_manage_empty">去「技能下载」逛逛，或从本地导入技能包。</string>
+    <string name="skill_manage_empty_title">还没有安装技能</string>
+    <string name="skill_manage_enabled">已启用 %1$d 个</string>
+    <string name="skill_manage_updates_badge"> · %1$d 个可更新</string>
+    <string name="skill_go_download">去下载</string>
+    <string name="skill_import_local">从本地导入技能包（.zip）</string>
+    <string name="skill_import_local_desc">支持离线导入，导入后可在列表中启停</string>
+    <string name="skill_import_done">已导入：%1$s</string>
+    <string name="skill_import_failed">导入失败：%1$s</string>
+    <string name="skill_delete_title">删除技能</string>
+    <string name="skill_delete_desc">确定删除「%1$s」？删除后不可恢复。</string>
+    <string name="skill_view_content">查看全文</string>
+    <string name="skill_content_title">技能全文</string>
+    <string name="skill_source_local">本地</string>
+    <string name="skill_enabled_count">已安装 %1$d 个</string>
+
+    <string name="skill_check_updates">检查更新</string>
+    <string name="skill_checking_updates">检查中…</string>
+    <string name="skill_update_available">可更新 v%1$s</string>
+    <string name="skill_update">更新</string>
+    <string name="skill_updates_none">所有技能均为最新</string>
+    <string name="skill_updates_found">发现 %1$d 个可更新技能</string>
+    <string name="skill_updates_failed">检查更新失败：%1$s</string>
+
+    <string name="skill_tool_install_title">安装技能</string>
+    <string name="skill_tool_install_message">%1$s\n版本：%2$s ｜ 来源：%3$s\n兼容性：%4$s\n\n第三方技能仅描述工具协作约定，不授予新权限；包内脚本不会自动执行。确认安装？</string>
+    <string name="skill_tool_install_denied">用户拒绝了本次技能安装，未安装任何内容。不要重试；可建议用户自行在技能商店查看。</string>
+
+</resources>
